@@ -6,9 +6,10 @@ Develop, document and present our working group's recommendations on open source
 
 **Our specific deliverables are**
 1. Recommendation on open source licenses to suit the target state of SCOS
-2. List or risks and downsides related to Open Source. with potential ways to mitigate those risks 3. Model organizations
-4. Code commit, core team membership, release pipeline
-5. Engage and manage the community
-6. grow the community of contributors
+2. List or risks and downsides related to Open Source. with potential ways to mitigate those risks 
+3. Identify model organizations that do open source well
+4. Identify a process for code commit, core team membership, release pipeline
+5. Recommendation on how to engage and manage the community
+6. Suggestions for how to grow the community of contributors
 
 
