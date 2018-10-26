@@ -5,7 +5,7 @@ Welcome to the TechnicalWorkingGroup wiki!
 Develop, document and present our working group's recommendations on open source policies, licenses, protocols, and target operating models for the use of Open Source in the context of the Smart Columbus Operating System.
 
 **Our specific deliverables are**
-1. Recommendation on open source licenses to suit the target state of SCOS
+1. Recommendation on [open source licenses](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Licensing-Models) to suit the target state of SCOS
 2. List or risks and downsides related to Open Source. with potential ways to mitigate those risks 
 3. Identify model organizations that do open source well
 4. Identify a process for code commit, core team membership, release pipeline
