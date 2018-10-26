@@ -1,0 +1,1 @@
+Maybe put a matrix here of features/pros/cons of potential licensing options.
