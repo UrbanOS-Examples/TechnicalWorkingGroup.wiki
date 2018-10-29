@@ -15,7 +15,9 @@ Develop, document and present our working group's recommendations on open source
 **Schedule of milestones for reporting out on deliverables**
 
 November 15 - #2 and #3
+
 December 13 - #4 and #5
+
 January 24 - #1 and #6
 
 
