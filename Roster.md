@@ -7,6 +7,7 @@
 | Mihail     | Chirita   | Mihail Chirita  | Member                | mihailrc@gmail.com              |                            |
 | Johnson    | Denen     | Johnson Denen   | Member                | jdenen@pillartechnology.com     | Pillar Technology          |
 | Vince      | DiMascio  | Vince DiMascio  | Facilitator           | vince.dimascio@gmail.com        | BAL Global                 |
+| Shawn      | Hooton  | Shawn Hooton  | Member           | shawn.hooton@elastic.co       | Elastic                 |
 | Brian      | King      | Brian King      | Member                | bjking@columbus.gov             |                            |
 | Chris      | McClellan | Chris McClellan | Member                | cmcclellan@pillartechnology.com | Pillar Technology          |
 | Monica     | McJunkin  | Monica McJunkin | Facilitator           | monica.mcj@gmail.com            |                            |
