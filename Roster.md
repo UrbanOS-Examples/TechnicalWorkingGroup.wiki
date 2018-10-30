@@ -17,3 +17,4 @@
 | Adam       | Sauer     | Adam Sauer      | Member                | adam@proteonsoftware.com        | Proteon Software           |
 | Bill       | Schwanitz | Bill Schwanitz  | Member                | bilsch@bilsch.org               |                            |
 | Sharon     | Wilhelm   | Sharon Wilhelm  | Facilitator           | sharonmwilhelm@gmail.com        |                            |
+| Joel       | Gerber    | Joel Gerber     | Member                | joel.gerber@adherishealth.com   | Adheris Health                           |
