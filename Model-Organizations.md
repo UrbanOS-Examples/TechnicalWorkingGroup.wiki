@@ -1,5 +1,7 @@
 Who engages the community well?  Who has the best quality and security?  And stuff like that.
 
+Reference issues [#2](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/2) and possibly others
+
 This post from WAY BACK in 2003 has some great stuff in it: [A Group Is Its Own Worst Enemy](http://www.shirky.com/writings/herecomeseverybody/group_enemy.html)
 
 It's long, but it gets down to:
