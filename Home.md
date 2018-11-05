@@ -24,5 +24,5 @@ January 24 - #1 and #6
 
 October 18 - [Kickoff](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Minutes:-20181018-TWG-Kickoff)
 
-November 2 - [Checkin] (https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Minutes:--20181102)
+November 2 - [Checkin](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Minutes:--20181102)
 
