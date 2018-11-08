@@ -15,6 +15,7 @@ License recommendation may vary based on the type of software being licensed.
 * End User Applications
 * Development Tools
 * Deployment Configurations ([Helm Charts](https://helm.sh/), etc.)
+* Data models
 
 ## Non-Software Assets
 
