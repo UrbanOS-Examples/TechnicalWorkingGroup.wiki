@@ -46,6 +46,10 @@
       * [Pros](#pros-10)
       * [Cons](#cons-10)
       * [Misc final thoughts](#misc-final-thoughts-10)
+   * [<a href="https://wiki.osmfoundation.org/wiki/Main_Page" rel="nofollow">OpenStreetMap</a> Foundation](#openstreetmap)
+      * [Pros](#pros-11)
+      * [Cons](#cons-11)
+      * [Misc final thoughts](#misc-final-thoughts-11)
 * [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
 
 ## Background
@@ -267,6 +271,24 @@ We need specific projects which google has launched. It may be better to replace
 #### Pros
 
 #### Cons
+
+#### Misc final thoughts
+
+### [OpenStreetMap](https://wiki.osmfoundation.org/wiki/Main_Page) Foundation
+
+OpenStreetMap (OSM) is an initiative to create and provide free geographic data, such as street maps, to anyone. The OpenStreetMap Foundation is an international not-for-profit organization supporting, but not controlling, the OpenStreetMap Project. It is dedicated to encouraging the growth, development and distribution of free geospatial data and to providing geospatial data for anyone to use and share.
+
+#### Pros
+
+1. The data is shared under the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
+1. This is a very established and tested open-source infrastructure for geospatial-specific datasets. Cities around the world already use OSM for navigation and urban planning. As a majority of the data in the Operating System has some form of geospatial element, it seems in our advantage to explore more development of our infrastructure in ways that are compatible with theirs.
+1. There are several [tutorials](https://learnosm.org/en/beginner/) on contributing to the data.
+1. The OSM Foundation leads several fundraising efforts, and hosts a number of annual regional and international conferences to grow the community.
+1. Many for-profit mapping organizations have close connections with the OpenStreetMap community
+
+#### Cons
+
+1. The content and community moderation is not as mature as other organizations such as [WikiMedia](https://www.wikimedia.org/).
 
 #### Misc final thoughts
 
