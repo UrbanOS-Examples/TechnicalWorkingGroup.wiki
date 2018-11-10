@@ -18,6 +18,6 @@
  | Phil Norman | Member | philnorman2@gmail.com | 
  | Jim Perry | Member | jperry@cas.org | Chemical Abstracts Service
  | Adam Sauer | Member | adam@proteonsoftware.com | Proteon Software
- | Bill Schwanitz | Member | bilsch@bilsch.org | 
+ | Bill Schwanitz | Member | bilsch@bilsch.org | CoverMyMeds
  | Mike Teets | Member | teamteets@gmail.com  | 
  | Sharon Wilhelm | Facilitator | sharonmwilhelm@gmail.com | 
