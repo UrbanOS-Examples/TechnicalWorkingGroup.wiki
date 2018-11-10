@@ -1,4 +1,3 @@
-## Table of contents
 
 * [Background](#background)
 * [Model Organizations](#model-organizations)
@@ -61,7 +60,7 @@ This is currently receiving updates - we are considering this a DRAFT for now.
 
 As part of the endeavor towards developing an open source footprint for the [SmartCity Columbus](https://www.smartcolumbusos.com/) we have asked ourselves a seemingly simple question - How do we plan to interact with the community in the context of open source. Sure we plan to use plenty of open source software components ( [open source](https://opensource.org/), [free software](https://www.fsf.org/about/what-is-free-software) - nit pick for later - reference issue [#1](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/1)).
 
-The Smart Columbus Operating system itself will be built with / around a number of open source software packages. It is certainly likely there will be contributions back to these communities ( pull requests, documentation, filing issues etc ). When it comes to building a community of our own we need to think very hard about what other organizations, communities and even individuals have done. What has worked well, what has not worked, how do the users of these projects perceive.
+The Smart Columbus Operating system itself will be built with / around a number of open source software packages. It is certainly likely there will be contributions back to these communities ( pull requests, documentation, filing issues etc ). When it comes to building a community of our own we need to think very hard about what other organizations, communities and even individuals have done. What has worked well, what has not worked.
 
 We have taken what felt like the right approach towards this end. We have opened up a github [repo](https://github.com/SmartColumbusOS/TechnicalWorkingGroup) along with a number of [issues](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues) to discuss the various aspects. This document is intended to combine the points as discussed in issue [#2](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/2) around Model Organizations - we strongly encourage you to review the comments in this issue. With this said, the wiki document is intended to be a [living document](https://en.wikipedia.org/wiki/Living_document) - just because we discussed something a particular way ( or did not mention something in the issue ) does not intend to imply we are done. This document **should** continue to be maintained as our project continues. Things change and that should be **a good thing**.
 
@@ -81,16 +80,16 @@ Our goal is to build the foundation for a healthy open source community in/aroun
 Please note, the order of these questions is not necessarily ordered or weighted - should they be?
 
 1. How does the project / organization take feedback?
-    * Issues
-    * Pull Requests
-    * Email / other
-    * Forum / Slack?
+   * Issues
+   * Pull Requests
+   * Email / other
+   * Forum / Slack?
 1. Do they communicate a roadmap?
    * Are the application / project features must be publicly visible
    * Does the community have input on this roadmap?
 1. How is licensing handled?
-  * Existing [opensource](https://opensource.org/licenses) license?
-  * Some other license?
+   * Existing [opensource](https://opensource.org/licenses) license?
+   * Some other license?
 1. Are the issues / bugs / enhancements publicly accessible?
    * May get too far into the how, what are they using for issue tracking
    * How transparent are they with bugs, exploits?
