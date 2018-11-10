@@ -1,4 +1,3 @@
-## Table of contents
 
 * [Background](#background)
 * [Model Organizations](#model-organizations)
@@ -8,49 +7,29 @@
       * [Pros](#pros)
       * [Cons](#cons)
       * [Misc final thoughts](#misc-final-thoughts)
-   * [Redhat - IN PROGRESS](#redhat---in-progress)
+   * [Apache Software Foundation](#apache-software-foundation)
       * [Pros](#pros-1)
       * [Cons](#cons-1)
       * [Misc final thoughts](#misc-final-thoughts-1)
-   * [<a href="http://apache.org/" rel="nofollow">Apache Software Foundation</a>](#apache-software-foundation)
+   * [Debian](#debian)
       * [Pros](#pros-2)
       * [Cons](#cons-2)
       * [Misc final thoughts](#misc-final-thoughts-2)
-   * [Google](#google)
+   * [Fedora](#fedora)
       * [Pros](#pros-3)
       * [Cons](#cons-3)
       * [Misc final thoughts](#misc-final-thoughts-3)
-   * [[Microsoft](#microsoft)
+   * [Wikimedia](#wikimedia)
       * [Pros](#pros-4)
       * [Cons](#cons-4)
       * [Misc final thoughts](#misc-final-thoughts-4)
-   * [Hashicorp](#hashicorp)
+   * [Rust language](#rust-language)
       * [Pros](#pros-5)
       * [Cons](#cons-5)
       * [Misc final thoughts](#misc-final-thoughts-5)
-   * [Docker](#docker)
+   * [OpenStreetMap Foundation](#openstreetmap-foundation)
       * [Pros](#pros-6)
       * [Cons](#cons-6)
-      * [Misc final thoughts](#misc-final-thoughts-6)
-   * [Debian](#debian)
-      * [Pros](#pros-7)
-      * [Cons](#cons-7)
-      * [Misc final thoughts](#misc-final-thoughts-7)
-   * [Fedora](#fedora)
-      * [Pros](#pros-8)
-      * [Cons](#cons-8)
-      * [Misc final thoughts](#misc-final-thoughts-8)
-   * [Wikimedia](#wikimedia)
-      * [Pros](#pros-9)
-      * [Cons](#cons-9)
-      * [Misc final thoughts](#misc-final-thoughts-9)
-   * [Rust language](#rust-language)
-      * [Pros](#pros-10)
-      * [Cons](#cons-10)
-      * [Misc final thoughts](#misc-final-thoughts-10)
-   * [OpenStreetMap Foundation](#openstreetmap-foundation)
-      * [Pros](#pros-11)
-      * [Cons](#cons-11)
 * [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
 
 ---
@@ -61,63 +40,65 @@ This is currently receiving updates - we are considering this a DRAFT for now.
 
 As part of the endeavor towards developing an open source footprint for the [SmartCity Columbus](https://www.smartcolumbusos.com/) we have asked ourselves a seemingly simple question - How do we plan to interact with the community in the context of open source. Sure we plan to use plenty of open source software components ( [open source](https://opensource.org/), [free software](https://www.fsf.org/about/what-is-free-software) - nit pick for later - reference issue [#1](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/1)).
 
-The Smart Columbus Operating system itself will be built with / around a number of open source software packages. It is certainly likely there will be contributions back to these communities ( pull requests, documentation, filing issues etc ). When it comes to building a community of our own we need to think very hard about what other organizations, communities and even individuals have done. What has worked well, what has not worked, how do the users of these projects perceive.
+The Smart Columbus Operating system itself will be built with / around a number of open source software packages. It is certainly likely there will be contributions back to these communities ( pull requests, documentation, filing issues etc ). When it comes to building a community of our own we need to think very hard about what other organizations, communities and even individuals have done. What has worked well, what has not worked.
 
 We have taken what felt like the right approach towards this end. We have opened up a github [repo](https://github.com/SmartColumbusOS/TechnicalWorkingGroup) along with a number of [issues](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues) to discuss the various aspects. This document is intended to combine the points as discussed in issue [#2](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/2) around Model Organizations - we strongly encourage you to review the comments in this issue. With this said, the wiki document is intended to be a [living document](https://en.wikipedia.org/wiki/Living_document) - just because we discussed something a particular way ( or did not mention something in the issue ) does not intend to imply we are done. This document **should** continue to be maintained as our project continues. Things change and that should be **a good thing**.
+
+Please note this document is intended to focus on the *what* not the *how*. What *ideals* we should look look to adopt, what should we *watch out for* / look to prevent. There are other high-level issues such as license selection which will dive further into these key areas. This document is more or less a building block / foundation for future work.
 
 ## Model Organizations
 
 ### Qualifications for a "model organization"
 
-What is it that would make for a good role model? We should not look just at what was done well. We must also consider what has not gone well - there are still things ( likely more ) to learn.
+Our goal is to build the foundation for a healthy open source community in/around Smart City Columbus. We must find out what other organizations and projects have done well and, when appropriate, look for characteristics of what not to do / avoid. We must ask ourselves a few questions about each project / community we intend to evaluate:
 
-The order of these rules is not necessarily ordered - certainly could be.
+1. How healthy is their community?
+1. Is there anything which makes this community welcoming or otherwise?
+1. Have there been situations which caused fractures in the community?
+1. If there were fractures, how bad - what happened and what, if any, were the warning signs
 
-1. We must always welcome feedback
-    * Reference [The three ways](https://itrevolution.com/the-three-ways-principles-underpinning-devops/) as discussed in [The Phoenix Project](https://itrevolution.com/book/the-phoenix-project/) - the second way.
-    * Issues
-    * Pull Requests
-    * Email / other
-    * Forum / Slack?
-1. Communicate Roadmap
-   * All application / project features must be publicly visible
-   * The projects coming from the Smart Columbus OS should have a clearly defined roadmap
-   * The community, to a certain degree, should have input on this roadmap
-     * Will be difficult to address a number of different issues
-       1. Feature not needed by project owners
-       1. Similarity to in-progress work but conflicting direction, code etc
-       1. Too difficult to integrate
-       1. ... etc not necessary to enumerate all scenarios here / now
-1. Clearly licensed
-   * This is being discussed in greater detail in issue [#3](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/3)
-1. All issues related to each project is public
-   * This could be via github issues or some other issue tracker
-   * **Full** transparency is a must to build / maintain trust
-1. Provide clear and concise documentation
-   * Full documentation of any / all features
-   * Clear and accurate code / api documentation
-     * Preferably auto-generated as part of the build / release process
-   * implementation, administrative and operational documentation
-     * May not always be appropriate
-     * Document usage of tools etc
-1. Maintain Contributors for each project
-   * Contributors.md in the code repo
-   * Release notes reference
-   * ... etc
-1. We must clearly convey a process for contribution
-   * This is being discussed in greater detail in issue [#4](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/4)
-1. We should weigh having a code of conduct
-   * There is reasonable concern this could deter contributors
-   * This is being discussed in greater detail in issue [#5](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/5)
-1. We should weigh having a Contributor License Agreement
-   * This is being discussed in greater detail in issue [#6](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/6)
+Please note, the order of these questions is not necessarily ordered or weighted - should they be?
+
+1. How does the project / organization take feedback?
+   * Issues
+   * Pull Requests
+   * Email / other
+   * Forum / Slack?
+1. Do they communicate a roadmap?
+   * Are the application / project features must be publicly visible
+   * Does the community have input on this roadmap?
+1. How is licensing handled?
+   * Existing [opensource](https://opensource.org/licenses) license?
+   * Some other license?
+1. Are the issues / bugs / enhancements publicly accessible?
+   * May get too far into the how, what are they using for issue tracking
+   * How transparent are they with bugs, exploits?
+   * How do they prioritize bug fixes and security issues?
+1. What kind of documentation do they provide?
+   * Is the documentation stored in a revision control system?
+   * What about things like api / code-level documentation?
+   * implementation, administrative and operational documentation?
+1. Do they publish / maintain contributors for each project
+   * Contributors.md or equivalent in the code repo?
+   * Release notes reference?
+1. What is their process for accepting community contributions
+   * Do they require a Contributor License Agreement?
+   * Pull requests accepted?
+   * How is the communication during the review process?
+      * simple yes / no
+      * some form of mentoring / code improvement?
+1. Is there a code of conduct?
+1. How long as the project / organization existed?
+   * If this is an organization are they solely focused on open source software / products?
+   * Do they follow an [open core](https://en.wikipedia.org/wiki/Open-core_model) model?
 
 ## Chosen model organizations / projects
 
 Please take these as they are intended - an honest view without bias and with the goal of educating ourselves to be better stewards to build a great open source community. The list of organizations / projects below are for reference and to inform ourselves of what to do, what not to do and things to watch out for to keep the environment healthy and inclusive.
 
-### Elastic.co
+For now the format is not in a form / chart layout as this would likely be far too difficult to read. Not sure if it would make sense for a change in the future or not.
 
+### Elastic.co
 
 [Elastic.co](https://www.elastic.co/) is a software development company which started with 3 main products - each of which were being developed separately [at the time](https://www.elastic.co/about/history-of-elasticsearch). The imfamous [elk](https://www.elastic.co/elk-stack) was comprised of these three open source projects - Elasticsearch, Logstash and Kibana. The main projects eventually combined forces via the elastic.co corporation. Their products have continued to have strong adoption and continued growth in other sectors with things like beats apm and others.
 
@@ -167,74 +148,58 @@ The elasticsearch and other components have been open source for some time, sugg
 
 Over-all I feel the elastic.co community is very healthy. There are a few aspects which could possibly be improved upon but looking at the number of contributors over time just on code is quite impressive. We could learn a lot especially when it comes to mixing open source / open core and having modules / plugins which allow for professional services and customized integrations and extensions.
 
-### Redhat - IN PROGRESS
+### Apache Software Foundation
 
-[Redhat](https://www.redhat.com) has been around for a very long time. What started as an open source [linux distribution](https://en.wikipedia.org/wiki/Red_Hat_Linux) back in 2004 has since grown into a multi-billion dollar company ( most recently being [acquired](https://www.redhat.com/en/partners/red-hat-and-ibm) by [IBM](https://www.ibm.com) ).
+Rather than focus on projects which are part of the [Apache Software Foundation] we should focus specifically on how the ASF itself [works](http://apache.org/foundation/how-it-works.html).
 
-Redhat, as a commercial organization, has gone on to [acquire](https://en.wikipedia.org/wiki/Red_Hat#Acquisitions) a number of other companies. A non-exhaustive list:
+Note this is a copy/paste from [how-it-works](http://apache.org/foundation/how-it-works.html)
 
-1. [JBoss](https://en.wikipedia.org/wiki/JBoss_%28company%29)
-2. [Gluster](https://en.wikipedia.org/wiki/Gluster)
-3. [CentOS](https://en.wikipedia.org/wiki/CentOS)
-4. ... lots more
+```
+The Apache Software Foundation (ASF) is a 501(c)3 non-profit public charity organization incorporated in the United States of America and was formed in 1999 primarily to:
+   * provide a foundation for open, collaborative software development projects by supplying hardware, communication, and business infrastructure
+   * create an independent legal entity to which companies and individuals can donate resources and be assured that those resources will be used for the public benefit
+   * provide a means for individual volunteers to be sheltered from legal suits directed at the Foundation's projects
+   * protect the 'Apache' brand, as applied to its software products, from being abused by other organizations
 
-Many(need citation) of these acquisitions have resulted in closed source applications being released under an open source license.
-
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
-
-### [Apache Software Foundation](http://apache.org/)
-
-We need specific projects which fall under the Apache Software Foundation. It may be better to replace this section with a section each for the projects
+That's the dry fact, but how did all this come to be and what does it really mean in its details? We need to step back a little in history.
+```
 
 #### Pros
 
-#### Cons
-
-#### Misc final thoughts
-
-### Google
-
-We need specific projects which google has launched. It may be better to replace this section with a section each for the projects
-
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
-
-### [Microsoft
-
-... summary ...
-
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
-
-### Hashicorp
-
-... summary ...
-
-#### Pros
+1. Functions as a meritocracy - government by merit
+   * As individuals contribute code, they are eventually given access to the code repository for a given project
+      * this allows each project to scale up/down independent of any other project
+      * purely voluntary
+1. by-product of meritocracy this prevents a top-down monoculture governing all projects
+1. Very effective structure
+   * ( these are copy/paste from the how-it-works page as well )
+   * Board of Directors (board) governs the foundation and is composed of members.
+   * Project Management Committees (PMC) govern the projects, and they are composed of committers. (Note that every member is, by definition, also a committer.)
+   * Various Officers of the corporation, appointed by the board, who set Foundation-wide policies in specific areas (legal, brand, fundraising, etc.)
+1. published [bylaws](http://apache.org/foundation/bylaws.html)
+1. published [governance](http://apache.org/foundation/governance/)
+1. published [project management communities](http://apache.org/foundation/governance/pmcs.html)
+1. Strong focus of  [independence](http://community.apache.org/projectIndependence.html) from undue commercial influence.
+1. Great focus on [philosophy](http://apache.org/foundation/how-it-works.html#philosophy) to guide the projects
+1. Consideration for [confidentiality](http://apache.org/foundation/how-it-works.html#confidential) balanced with public discussions
+1. [Incubator](http://apache.org/foundation/how-it-works.html#incubator) for on-boarding of new projects
+1. published [code of conduct](http://apache.org/foundation/policies/conduct.html)
+   * and [anti-harassment](http://apache.org/foundation/policies/anti-harassment.html) policy
 
 #### Cons
 
-#### Misc final thoughts
-
-### Docker
-
-... summary ...
-
-#### Pros
-
-#### Cons
+1. Bootstrapping this type of committee is likely to need outside help
+   * We really should reach out to ASF if we go this route
+1. Will require an investment of/in local individuals to build out
 
 #### Misc final thoughts
+
+This is likely the model we should look to follow. It will fit very well in a number of ways:
+
+1. We are planning to have our public software projects
+1. We are looking to have other cities adopt this software and extend
+   * And we would have a natural way to build out a board - get people from across the implementations ( regardless of size )
+1. Having a format such as the [how it works](http://apache.org/foundation/how-it-works.html) and encouraging for each project to self-manage has the potential to significantly reduce the over-all burden of any one city / user.
 
 ### Debian
 
