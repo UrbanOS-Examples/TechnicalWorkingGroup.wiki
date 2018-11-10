@@ -1,4 +1,5 @@
-## Table of contents 
+## Table of contents
+
 * [Background](#background)
 * [Model Organizations](#model-organizations)
    * [Qualifications for a "model organization"](#qualifications-for-a-model-organization)
@@ -47,6 +48,9 @@
       * [Pros](#pros-10)
       * [Cons](#cons-10)
       * [Misc final thoughts](#misc-final-thoughts-10)
+   * [OpenStreetMap Foundation](#openstreetmap-foundation)
+      * [Pros](#pros-11)
+      * [Cons](#cons-11)
 * [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
 
 ---
@@ -61,59 +65,58 @@ The Smart Columbus Operating system itself will be built with / around a number 
 
 We have taken what felt like the right approach towards this end. We have opened up a github [repo](https://github.com/SmartColumbusOS/TechnicalWorkingGroup) along with a number of [issues](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues) to discuss the various aspects. This document is intended to combine the points as discussed in issue [#2](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/2) around Model Organizations - we strongly encourage you to review the comments in this issue. With this said, the wiki document is intended to be a [living document](https://en.wikipedia.org/wiki/Living_document) - just because we discussed something a particular way ( or did not mention something in the issue ) does not intend to imply we are done. This document **should** continue to be maintained as our project continues. Things change and that should be **a good thing**.
 
+Please note this document is intended to focus on the *what* not the *how*. What *ideals* we should look look to adopt, what should we *watch out for* / look to prevent. There are other high-level issues such as license selection which will dive further into these key areas. This document is more or less a building block / foundation for future work.
+
 ## Model Organizations
 
 ### Qualifications for a "model organization"
 
-What is it that would make for a good role model? We should not look just at what was done well. We must also consider what has not gone well - there are still things ( likely more ) to learn.
+Our goal is to build the foundation for a healthy open source community in/around Smart City Columbus. We must find out what other organizations and projects have done well and, when appropriate, look for characteristics of what not to do / avoid. We must ask ourselves a few questions about each project / community we intend to evaluate:
 
-The order of these rules is not necessarily ordered - certainly could be.
+1. How healthy is their community?
+1. Is there anything which makes this community welcoming or otherwise?
+1. Have there been situations which caused fractures in the community?
+1. If there were fractures, how bad - what happened and what, if any, were the warning signs
 
-1. We must always welcome feedback
-   * Reference [The three ways](https://itrevolution.com/the-three-ways-principles-underpinning-devops/) as discussed in [The Phoenix Project](https://itrevolution.com/book/the-phoenix-project/) - the second way.
-   * Issues
-   * Pull Requests
-   * Email / other
-   * Forum / Slack?
-1. Communicate Roadmap
-   * All application / project features must be publicly visible
-   * The projects coming from the Smart Columbus OS should have a clearly defined roadmap
-   * The community, to a certain degree, should have input on this roadmap
-     * Will be difficult to address a number of different issues
-       1. Feature not needed by project owners
-       1. Similarity to in-progress work but conflicting direction, code etc
-       1. Too difficult to integrate
-       1. ... etc not necessary to enumerate all scenarios here / now
-1. Clearly licensed
-   * This is being discussed in greater detail in issue [#3](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/3)
-1. All issues related to each project is public
-   * This could be via github issues or some other issue tracker
-   * **Full** transparency is a must to build / maintain trust
-1. Provide clear and concise documentation
-   * Full documentation of any / all features
-   * Clear and accurate code / api documentation
-     * Preferably auto-generated as part of the build / release process
-   * implementation, administrative and operational documentation
-     * May not always be appropriate
-     * Document usage of tools etc
-1. Maintain Contributors for each project
-   * Contributors.md in the code repo
-   * Release notes reference
-   * ... etc
-1. We must clearly convey a process for contribution
-   * This is being discussed in greater detail in issue [#4](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/4)
-1. We should weigh having a code of conduct
-   * There is reasonable concern this could deter contributors
-   * This is being discussed in greater detail in issue [#5](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/5)
-1. We should weigh having a Contributor License Agreement
-   * This is being discussed in greater detail in issue [#6](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/6)
+Please note, the order of these questions is not necessarily ordered or weighted - should they be?
+
+1. How does the project / organization take feedback?
+    * Issues
+    * Pull Requests
+    * Email / other
+    * Forum / Slack?
+1. Do they communicate a roadmap?
+   * Are the application / project features must be publicly visible
+   * Does the community have input on this roadmap?
+1. How is licensing handled?
+  * Existing [opensource](https://opensource.org/licenses) license?
+  * Some other license?
+1. Are the issues / bugs / enhancements publicly accessible?
+   * May get too far into the how, what are they using for issue tracking
+   * How transparent are they with bugs, exploits?
+   * How do they prioritize bug fixes and security issues?
+1. What kind of documentation do they provide?
+   * Is the documentation stored in a revision control system?
+   * What about things like api / code-level documentation?
+   * implementation, administrative and operational documentation?
+1. Do they publish / maintain contributors for each project
+   * Contributors.md or equivalent in the code repo?
+   * Release notes reference?
+1. What is their process for accepting community contributions
+  * Do they require a Contributor License Agreement?
+  * Pull requests accepted?
+1. Do they have a code of conduct?
+1. How long as the project / organization existed?
+   * If this is an organization are they solely focused on open source software / products?
+   * Do they follow an [open core](https://en.wikipedia.org/wiki/Open-core_model) model?
 
 ## Chosen model organizations / projects
 
 Please take these as they are intended - an honest view without bias and with the goal of educating ourselves to be better stewards to build a great open source community. The list of organizations / projects below are for reference and to inform ourselves of what to do, what not to do and things to watch out for to keep the environment healthy and inclusive.
 
-### Elastic.co
+For now the format is not in a form / chart layout as this would likely be far too difficult to read. Not sure if it would make sense for a change in the future or not.
 
+### Elastic.co
 
 [Elastic.co](https://www.elastic.co/) is a software development company which started with 3 main products - each of which were being developed separately [at the time](https://www.elastic.co/about/history-of-elasticsearch). The imfamous [elk](https://www.elastic.co/elk-stack) was comprised of these three open source projects - Elasticsearch, Logstash and Kibana. The main projects eventually combined forces via the elastic.co corporation. Their products have continued to have strong adoption and continued growth in other sectors with things like beats apm and others.
 
@@ -137,7 +140,7 @@ The elasticsearch and other components have been open source for some time, sugg
      * including additional [licenses](https://github.com/elastic/elasticsearch/tree/master/licenses)
    * etc not going to enumerate all
 1. Very active external Contributors
-   * [elasticsearch](https://github.com/elastic/elasticsearch/graphs/contributors) has 1107 at this time
+   * [elasticsearch](https://github.com/elastic/elasticsearch/graphs/contributors) has 1108 at this time
    * [kibana](https://github.com/elastic/kibana/graphs/contributors) has 295
    * [beats](https://github.com/elastic/beats/graphs/contributors) has 311
    * etc, not going to enumerate all
@@ -272,6 +275,21 @@ We need specific projects which google has launched. It may be better to replace
 
 #### Misc final thoughts
 
+### OpenStreetMap Foundation
+
+[OpenStreetMap](https://wiki.osmfoundation.org/wiki/Main_Page) (OSM) is an initiative to create and provide free geographic data, such as street maps, to anyone. The OpenStreetMap Foundation is an international not-for-profit organization supporting, but not controlling, the OpenStreetMap Project. It is dedicated to encouraging the growth, development and distribution of free geospatial data and to providing geospatial data for anyone to use and share.
+
+#### Pros
+
+1. The data is shared under the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
+1. This is a very established and tested open-source infrastructure for geospatial-specific datasets. Cities around the world already use OSM for navigation and urban planning. As a majority of the data in the Operating System has some form of geospatial element, it seems in our advantage to explore more development of our infrastructure in ways that are compatible with theirs.
+1. There are several [tutorials](https://learnosm.org/en/beginner/) on contributing to the data.
+1. The OSM Foundation leads several fundraising efforts, and hosts a number of annual regional and international conferences to grow the community.
+1. Many for-profit mapping organizations have close connections with the OpenStreetMap community
+
+#### Cons
+
+1. The content and community moderation is not as mature as other organizations such as [WikiMedia](https://www.wikimedia.org/).
 ---
 
 Preserved from original for now - this needs merged
