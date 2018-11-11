@@ -25,10 +25,9 @@ Table of contents:
       * [Cons](#cons-4)
 * [Recommendations](#recommendations)
    * [From the pptx:](#from-the-pptx)
-   * [Downsides](#downsides)
    * [Who might we model after?](#who-might-we-model-after)
       * [Pros](#pros-5)
-      * [Cons](#cons-5)
+      * [Cons ( aka risks )](#cons--aka-risks-)
 * [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
 
 ---
@@ -280,13 +279,9 @@ The recommendations section for now is being written to fill out a powerpoint an
 1. Who might we model after?
    * At least 1 organization to recommend to use as a model
 
-### Downsides
-
-1. Without structure
-
 ### Who might we model after?
 
-Based on the research outlined in this document as well as the goals of the long-term support we recommend to model after the [Apache Software Foundation](#apache-software-foundation) from a model organization.
+Based on the research outlined in this document as well as the goals of the long-term support we recommend to model after the [Apache Software Foundation](#apache-software-foundation).
 
 #### Pros
 
@@ -320,7 +315,7 @@ For the model we have discussed at various points for the NGO / long-term suppor
    * new projects based on the needs of a city - giving back to the benefit others
 1. We prevent a monoculture
 
-#### Cons
+#### Cons ( aka risks )
 
 1. Could be perceived as too heavy of a solution
 1. We will have a lot of bootstrapping work to do
