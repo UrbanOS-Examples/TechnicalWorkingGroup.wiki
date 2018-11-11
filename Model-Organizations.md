@@ -1,3 +1,5 @@
+Table of contents:
+
 * [Background](#background)
 * [Model Organizations](#model-organizations)
    * [Qualifications for a "model organization"](#qualifications-for-a-model-organization)
@@ -19,8 +21,14 @@
       * [Cons](#cons-3)
       * [Misc final thoughts](#misc-final-thoughts-3)
    * [OpenStreetMap Foundation](#openstreetmap-foundation)
-      * [Pros](#pros-6)
-      * [Cons](#cons-6)
+      * [Pros](#pros-4)
+      * [Cons](#cons-4)
+* [Recommendations](#recommendations)
+   * [From the pptx:](#from-the-pptx)
+   * [Downsides](#downsides)
+   * [Who might we model after?](#who-might-we-model-after)
+      * [Pros](#pros-5)
+      * [Cons](#cons-5)
 * [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
 
 ---
@@ -176,6 +184,17 @@ That's the dry fact, but how did all this come to be and what does it really mea
 1. [Incubator](http://apache.org/foundation/how-it-works.html#incubator) for on-boarding of new projects
 1. published [code of conduct](http://apache.org/foundation/policies/conduct.html)
    * and [anti-harassment](http://apache.org/foundation/policies/anti-harassment.html) policy
+1. Established [roles](http://apache.org/foundation/how-it-works.html#roles)
+   *User
+   *Developer
+   *committer
+   *PMC member
+   *PMC chair
+   *ASF Member
+1. Focus on [project management](http://apache.org/foundation/how-it-works.html#management)
+1. Can be applied to our data governance and elsewhere
+1. [Sponsor](http://www.apache.org/foundation/thanks.html)-backed
+   * [Sponsorship Levels](http://www.apache.org/foundation/sponsorship.html)
 
 #### Cons
 
@@ -248,10 +267,70 @@ We should look to using the Open Source Definition more around the licensing eff
 #### Cons
 
 1. The content and community moderation is not as mature as other organizations such as [WikiMedia](https://www.wikimedia.org/).
+
+## Recommendations
+
+The recommendations section for now is being written to fill out a powerpoint and is more summary in nature. More will be added here shortly
+
+### From the pptx:
+
+1. Downsides
+   * What are the risks and issues?
+   * List of downsides with potential ways to mitigate
+1. Who might we model after?
+   * At least 1 organization to recommend to use as a model
+
+### Downsides
+
+1. Without structure
+
+### Who might we model after?
+
+Based on the research outlined in this document as well as the goals of the long-term support we recommend to model after the [Apache Software Foundation](#apache-software-foundation) from a model organization.
+
+#### Pros
+
+1. Started as a foundation to support the [apache](http://httpd.apache.org/) webserver project and has scaled to over [350](https://projects.apache.org/) projects
+1. Steady [growth](https://projects.apache.org/statistics.html) year over year
+   * Impressive [committer](https://projects.apache.org/timelines.html) activity
+1. Focused on building structure to support projects
+1. Addresses adding core contributors via a meritocracy - based on contributions of individuals
+1. Allows each project to run independent of each other
+1. On-boards new projects via an [incubator](http://apache.org/foundation/how-it-works.html#incubator) / mentoring process
+1. Less focus on specific languages or technologies
+1. Established [roles](http://apache.org/foundation/how-it-works.html#roles)
+   *User
+   *Developer
+   *committer
+   *PMC member
+   *PMC chair
+   *ASF Member
+1. Focus on [project management](http://apache.org/foundation/how-it-works.html#management)
+1. Can be applied to our data governance and elsewhere
+1. [Sponsor](http://www.apache.org/foundation/thanks.html)-backed via [Levels](http://www.apache.org/foundation/sponsorship.html)
+1. This model would work very well for our data based needs and use-cases
+
+For the model we have discussed at various points for the NGO / long-term support of this platform we need a good strong foundation. Building something along the lines of the Apache Software Foundation will check a number of the boxes for us. As we gain adoption in other cities, we will gain a number of key elements:
+
+1. Additional sponsorship opportunities
+1. Naturally allows for broader diversification of all resources
+   * people
+   * new contributors to existing projects
+   * Opportunity for new committers to core projects
+   * new projects based on the needs of a city - giving back to the benefit others
+1. We prevent a monoculture
+
+#### Cons
+
+1. Could be perceived as too heavy of a solution
+1. We will have a lot of bootstrapping work to do
+1. Initial board / roles will need special attention
+   * We want to get the start done right
+   * We should consider existing TWG individuals
+
 ---
 
-Preserved from original for now - this needs merged
-==
+## Preserved from original for now - this needs merged
 
 Who engages the community well?  Who has the best quality and security?  And stuff like that.
 
