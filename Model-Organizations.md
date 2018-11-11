@@ -18,14 +18,6 @@
       * [Pros](#pros-3)
       * [Cons](#cons-3)
       * [Misc final thoughts](#misc-final-thoughts-3)
-   * [Wikimedia](#wikimedia)
-      * [Pros](#pros-4)
-      * [Cons](#cons-4)
-      * [Misc final thoughts](#misc-final-thoughts-4)
-   * [Rust language](#rust-language)
-      * [Pros](#pros-5)
-      * [Cons](#cons-5)
-      * [Misc final thoughts](#misc-final-thoughts-5)
    * [OpenStreetMap Foundation](#openstreetmap-foundation)
       * [Pros](#pros-6)
       * [Cons](#cons-6)
@@ -240,26 +232,6 @@ The opensource.org [Open Source Definition](https://opensource.org/osd) licensin
 #### Misc final thoughts
 
 We should look to using the Open Source Definition more around the licensing efforts vs as part of the model organizations / projects.
-
-### Wikimedia
-
-... summary ...
-
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
-
-### Rust language
-
-... summary ...
-
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
 
 ### OpenStreetMap Foundation
 
