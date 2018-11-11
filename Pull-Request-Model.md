@@ -10,3 +10,5 @@ The process diagram below describes a typical workflow for accepting contributio
 It should be noted that a contributor could also be a member of the core team.
 In many projects, the core team follows the same process as any other contributor.
 
+
+[[images/PullRequestModel.png]]
