@@ -294,12 +294,12 @@ Based on the research outlined in this document as well as the goals of the long
 1. On-boards new projects via an [incubator](http://apache.org/foundation/how-it-works.html#incubator) / mentoring process
 1. Less focus on specific languages or technologies
 1. Established [roles](http://apache.org/foundation/how-it-works.html#roles)
-   *User
-   *Developer
-   *committer
-   *PMC member
-   *PMC chair
-   *ASF Member
+   * User
+   * Developer
+   * committer
+   * PMC member
+   * PMC chair
+   * ASF Member
 1. Focus on [project management](http://apache.org/foundation/how-it-works.html#management)
 1. Can be applied to our data governance and elsewhere
 1. [Sponsor](http://www.apache.org/foundation/thanks.html)-backed via [Levels](http://www.apache.org/foundation/sponsorship.html)
