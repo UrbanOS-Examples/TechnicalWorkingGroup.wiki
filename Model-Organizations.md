@@ -1,4 +1,3 @@
-
 * [Background](#background)
 * [Model Organizations](#model-organizations)
    * [Qualifications for a "model organization"](#qualifications-for-a-model-organization)
@@ -11,11 +10,11 @@
       * [Pros](#pros-1)
       * [Cons](#cons-1)
       * [Misc final thoughts](#misc-final-thoughts-1)
-   * [Debian](#debian)
+   * [Debian Social Contract](#debian-social-contract)
       * [Pros](#pros-2)
       * [Cons](#cons-2)
       * [Misc final thoughts](#misc-final-thoughts-2)
-   * [Fedora](#fedora)
+   * [opensource.org](#opensourceorg)
       * [Pros](#pros-3)
       * [Cons](#cons-3)
       * [Misc final thoughts](#misc-final-thoughts-3)
@@ -201,25 +200,46 @@ This is likely the model we should look to follow. It will fit very well in a nu
    * And we would have a natural way to build out a board - get people from across the implementations ( regardless of size )
 1. Having a format such as the [how it works](http://apache.org/foundation/how-it-works.html) and encouraging for each project to self-manage has the potential to significantly reduce the over-all burden of any one city / user.
 
-### Debian
+### Debian Social Contract
 
-... summary ...
+Copy from [Debian Social Contract](https://www.debian.org/social_contract) page:
 
-#### Pros
-
-#### Cons
-
-#### Misc final thoughts
-
-### Fedora
-
-... summary ...
+Debian, the producers of the Debian system, have created the **Debian Social Contract***. The [Debian Free Software Guidelines (DFSG)](https://www.debian.org/social_contract#guidelines) part of the contract, initially designed as a set of commitments that we agree to abide by, has been adopted by the free software community as the basis of the [Open Source Definition](https://opensource.org/docs/osd).
 
 #### Pros
 
+1. committed to releasing 100% free software
+1. Commit to remaining a part of the open source community via contributes back
+1. committed to keeping issues public
+1. Allow software not specific to their software distribution to be made available via a "non-free" repository
+1. Allows for derived works
+1. requires updates to a software patch be distributed with un-altered source code and patches applied at build-time
+1. includes anti-descrimination against people, groups as well as against fields of endeavor
+
 #### Cons
 
+1. Mostly deals with software licensing and not as strongly on community structure
+
 #### Misc final thoughts
+
+### opensource.org
+
+The opensource.org [Open Source Definition](https://opensource.org/osd) licensing has been derived from [Debian Free Software Guidelines](https://www.debian.org/social_contract#guidelines) document.
+
+#### Pros
+
+1. Pretty much the defacto standard for open source software licensing
+1. Allows for software to be distributed in both source and binary form
+1. requires updates to the software be distributed via patch files to be applied at build time
+1. includes anti-descrimination against people, groups as well as against fields of endeavor
+
+#### Cons
+
+1. This is mostly focused on the licensing of software and less on how to build a community
+
+#### Misc final thoughts
+
+We should look to using the Open Source Definition more around the licensing efforts vs as part of the model organizations / projects.
 
 ### Wikimedia
 
