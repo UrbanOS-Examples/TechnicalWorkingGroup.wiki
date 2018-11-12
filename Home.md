@@ -1,5 +1,9 @@
 Welcome to the TechnicalWorkingGroup wiki!
 
+This wiki is a working area for the Segment 3 TWG Technology group, which is focused on Open Source.  
+
+**Background:** 
+The Smart Columbus OS should comprise reproducible solutions that may be transferred to and adopted by other cities facing similar challenges.  The USDOT stated a strong preference that the OS team acquire, develop, and deliver code that is open source and available for license-free use and enhancement by third parties.
 
 **General Segment Deliverables:** 
 Develop, document and present our working group's recommendations on open source policies, licenses, protocols, and target operating models for the use of Open Source in the context of the Smart Columbus Operating System.
