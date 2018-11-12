@@ -1,3 +1,4 @@
+Open source projects come with a unique set of challenges, brought on by the lack of central control over the people participating in the project.  Each open source model comes with its own set of risks, but all open source projects share the following risks:  
 
 ### Code quality and application security
 These can be mitigated with proper identification of a core team who implements a pull request process with thorough review and feedback.  Specifics will be part of recommendation for deliverable #4.
