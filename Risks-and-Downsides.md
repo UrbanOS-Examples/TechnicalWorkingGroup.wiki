@@ -21,7 +21,7 @@ If the community is not managed and engaged properly, enthusiasm will fall off (
 
 Details to follow in Deliverable #1.
 
-**Component licenses :** if appropriate generate a license notices report to include with shipped software. 
+**Component licenses :** if appropriate include in the SDLC a review of components.  Adopt appropriate controls (e.g., identifying, generating, and maintaining license notices report to include with shipped software).
 
 **Reuse :**  certain restrictions may hamper our ability to share with other cities and application providers
 Care must be taken in selection of a license that permits the use and growth of the operating system. 
