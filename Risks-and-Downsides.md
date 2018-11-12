@@ -17,7 +17,9 @@ To protect the legal rights of OS users.  The SDLC should include controls (e.g.
 ###  Lack of engagement from the community
 If the community is not managed and engaged properly, enthusiasm will fall off (or never build), and code contributions will be few and far between. Recommendations on managing, and then growing, the community will be detailed in Deliverables #5 and #6.
 
-### Licensing selection and compliance.  Details to follow in Deliverable #1.
+### Licensing selection and compliance.  
+
+Details to follow in Deliverable #1.
 
 **Component licenses :** if appropriate generate a license notices report to include with shipped software. 
 
