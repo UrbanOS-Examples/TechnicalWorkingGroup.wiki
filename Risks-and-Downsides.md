@@ -1,8 +1,7 @@
-Please refer to [#8](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/8) for discussions on this topic.
 
 # NOTE
 
-This wiki document was created *without* a public discussion which was wrong on our part
+This wiki document was created *without* a public discussion which was wrong on our part. Please refer to [#8](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/8) for discussions on this topic.
 
 ---
 
