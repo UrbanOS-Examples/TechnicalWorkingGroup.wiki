@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licens
 
 | Criteria | Description | TWG Preference | Notes
 | --- | --- | --- | --- |
-| Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Permissive is preferred as opposed to Copyleft.  The default is no restrictions. | Commercial use may be discouraged by Copy Left restriction.  (applies throughout)
+| Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Permissive is preferred to Copyleft.  The default is no restrictions. | Commercial use may be discouraged by Copy Left restriction.  (applies throughout)
 | Distribution | Distribution of the code to third parties, e.g., commercial, government, and NGO entities. | Permissive is preferred to Copyleft.  The default is no restrictions. | |
 | Modification | Modification of the code by a licensee | Permissive is preferred to Copyleft.  The default is no restrictions. | |
 | Patent Grant | Protection of licensees from patent claims made by code contributors regarding their contribution, and protection of contributors from patent claims made by licensees | Patent Grant is required | Could be accomplished through add-on Contributor License Agreement. |
