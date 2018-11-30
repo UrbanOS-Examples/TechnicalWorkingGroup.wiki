@@ -262,6 +262,7 @@ We should look to using the Open Source Definition more around the licensing eff
 1. There are several [tutorials](https://learnosm.org/en/beginner/) on contributing to the data.
 1. The OSM Foundation leads several fundraising efforts, and hosts a number of annual regional and international conferences to grow the community.
 1. Many for-profit mapping organizations have close connections with the OpenStreetMap community
+1. In partnership with Mapbox, [a guide](https://mapbox.gitbooks.io/open-data-openstreetmap/content/) is available to outline how some relationships have already been created between cities and OpenStreetMaps.
 
 #### Cons
 
