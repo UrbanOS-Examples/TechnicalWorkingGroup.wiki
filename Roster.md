@@ -21,3 +21,4 @@
  | Bill Schwanitz | Member | bilsch@bilsch.org | CoverMyMeds | https://github.com/bilsch |
  | Mike Teets | Member | teamteets@gmail.com  | | x |
  | Sharon Wilhelm | Facilitator | sharonmwilhelm@gmail.com | | x |
+| Scott Merrill | Member | skippy@skippy.net | | x |
