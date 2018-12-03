@@ -11,7 +11,6 @@
  | Brian King | Member | bjking@columbus.gov | City of Columbus | x |
  | Austin Kucera | Member | akucera@pillartechnology.com | Pillar Technology | x |
  | Hong Li | Member | hli@pillartechnology.com | Pillar Technology | x |
- | Chris McClellan | Member | cmcclellan@pillartechnology.com | Pillar Technology | x |
  | Monica McJunkin | Facilitator | monica.mcj@gmail.com | | x |
  | Zach Mears | Member | zachary.mears@gmail.com | Covington | x |
  | Scott Merrill | Member | skippy@skippy.net | | x |
