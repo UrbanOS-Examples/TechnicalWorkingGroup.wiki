@@ -5,14 +5,24 @@ This document is intended to provide details on how we intend to function as a g
 Rough outline:
 
 Segment 3
-1. Milestones
-   * deliverables #2 and #3, due November 15 2018
-   * deliverables #4 and #5, due December 13 2018
-   * deliverables #1 and #6, due January 24 2019
-1. Issues
-1. Labels
-1. consolidate issues into Wiki documents
+1. [Milestones](https://help.github.com/articles/tracking-the-progress-of-your-work-with-milestones)
+   * deliverables #2 and #3, due [November 15 2018](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/milestone/1)
+   * deliverables #4 and #5, due [December 13 2018](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/milestone/2)
+   * deliverables #1 and #6, due [January 24 2019](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/milestone/3)
+1. [Issues](https://help.github.com/articles/managing-your-work-with-issues)
+1. [Labels](https://help.github.com/articles/labeling-issues-and-pull-requests)
+1. consolidate issues into [Wiki](https://help.github.com/articles/about-github-wikis/) documents
 
-# Tracking of issues / tasks
+# Tracking of work
 
-We are making heavy use 
+We are tracking our work a few ways. Each TWG segment ( current is 3 ) will have a list of deliverables. These deliverables should be cast as [Milestones](https://help.github.com/articles/about-milestones/) within our [issues](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues) repository.
+
+Each deliverable / milestone will have some set of requirements. These requirements should be broken down into workable units - issues. These issues should have some set of [labels](https://help.github.com/articles/labeling-issues-and-pull-requests/) assigned to them. The issues, when appropriate ( 99.9% of the time ), should also have their milestone set to the appropriate milestone.
+
+# Flow for work
+
+Generally speaking we are tracking each deliverable in 1 or more issues ( it may be necessary to break a larger issue into smaller workable units ). The over-all outcome for each deliverable will be a document of some kind. We have chosen as a group to consolidate these documents into [our wiki](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki). Additional information on working with the wiki is somewhat out of scope - reference [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) for details.
+
+These wiki documents are intended to be a summarization of the discussion held within the context of the issue(s). The role of the primary document writer is to consolidate the information in its raw state ( eg, comments on the issue ) into a distilled format meant for consumption by ourselves and/or the community. 
+
+Practically speaking not every part of the discussion in these issues will make it to the final document. We should link to the issue(s) from the start of the document to preserve access to these thoughts / ideas - there may be points missed during the consolidation process.
