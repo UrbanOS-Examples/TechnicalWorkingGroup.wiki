@@ -14,10 +14,10 @@
  | Monica McJunkin | Facilitator | monica.mcj@gmail.com | | x |
  | Zach Mears | Member | zachary.mears@gmail.com | Covington | x |
  | Scott Merrill | Member | skippy@skippy.net | | x |
- | Phil Norman | Member | philnorman2@gmail.com | N/A | https://github.com/PhilNorman2 | 
+ | Phil Norman | Member | philnorman2@gmail.com | N/A | [PhilNorman2](https://github.com/PhilNorman2) | 
  | Jim Perry | Member | jperry@cas.org | Chemical Abstracts Service | x |
  | Adam Sauer | Member | adam@proteonsoftware.com | Proteon Software | x |
- | Bill Schwanitz | Member | bilsch@bilsch.org | CoverMyMeds | https://github.com/bilsch |
+ | Bill Schwanitz | Member | bilsch@bilsch.org | CoverMyMeds | [bilsch](https://github.com/bilsch) |
  | Mike Teets | Member | teamteets@gmail.com  | | x |
  | Sharon Wilhelm | Facilitator | sharonmwilhelm@gmail.com | | x |
-| Scott Merrill | Member | skippy@skippy.net | | https://github.com/skpy |
+| Scott Merrill | Member | skippy@skippy.net | | [skpy](https://github.com/skpy) |
