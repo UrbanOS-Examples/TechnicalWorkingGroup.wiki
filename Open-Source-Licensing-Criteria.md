@@ -1,6 +1,7 @@
 Table of Contents
 
 [Purpose](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Open-Source-Licensing-Criteria#purpose)
+
 [Criteria](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Open-Source-Licensing-Criteria#criteria)
 
 # Purpose
