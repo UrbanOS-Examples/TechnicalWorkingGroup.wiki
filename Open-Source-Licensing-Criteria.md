@@ -1,6 +1,7 @@
 Table of Contents
 
 [Purpose](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Open-Source-Licensing-Criteria#purpose)
+[Criteria](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Open-Source-Licensing-Criteria#criteria)
 
 # Purpose
 The purpose of this document is to concisely define criteria to evaluate the open source licenses for the SmartColumbusOS open source platform.  This will aid in the selection of the open source license(s) and convey to the entire project team the rationale behind the selection.  It is a working document and as such criteria is expected to be added, modified and deleted as necessary as the project continues.  This document originated as a subtask of [Issue #3 - Licensing considerations / recommendations for the Smart Columbus OS.](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/3)
@@ -9,6 +10,7 @@ The initial criteria was seeded from the following:
 
 https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses  
 
+# Criteria
 | Criteria | Description | TWG Preference | Notes
 | --- | --- | --- | --- |
 | Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Permissive is preferred to Copyleft.  The default is no restrictions. | If we decide we don't want to allow the code ending up in a proprietary codebase we will reconsider (applies throughout)|
