@@ -14,6 +14,7 @@ The purpose of this document is to concisely define criteria to evaluate the ope
 The initial criteria was seeded from the following: 
 
 https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses
+
 | Criteria | Description | TWG Preference | Notes
 | --- | --- | --- | --- |
 | Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Permissive is preferred to Copyleft.  The default is no restrictions. | If we decide we don't want to allow the code ending up in a proprietary codebase we will reconsider (applies throughout)|
