@@ -67,8 +67,6 @@ We should develop a ( likely very short ) list of conditions for contributors to
 1. Willingness to make modifications to contributions before being accepted
 1. Politeness in dialog within the community ( issues, wiki, documentation etc )
 1. Expressed interest in a more active role within the project
-1. History of similar to other / external projects
-   * A little hazy on the wording here but hopefully this is understood. Higher ranking to people contributing / active in multiple communities
 
 Ideally, being a member of the core team isn't seen as a big deal. One can participate and contribute to both the community and the project(s) regularly and meaningfully without being a member of the core team. If the number of PRs to merge somehow becomes burdensome, adding another person to the core team might help keep things moving. In my experience, that's generally not been a real bottleneck.
 
