@@ -26,6 +26,7 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Third Parties (NGOs, Commercial entities)
 
 ### Roles
+* User
 * Developer
 * Data Curator
 * QA analysts
@@ -37,6 +38,8 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Establish a Code of Conduct that sets expectations for the behavior of all contributors on how to engage with each other on a daily basis. See Apache's [Code of Conduct](http://apache.org/foundation/policies/conduct.html) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
 * Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator).
 * Provide channels of communication with someone monitoring them to increase sense of community and involvement. 
- Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, etc.  Set a service level guideline for responding to issues. 
+ Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, bug reports by users, etc.  Set a service level guideline for responding to issues. 
+* Provide extensive documentation to prevent frustration and attrition for users and contributors.  This includes a .README [template](https://guides.github.com/features/wikis/), [contribution guidelines](https://help.github.com/articles/setting-guidelines-for-repository-contributors/) and [pull request workflow](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model).
+* Provide a structure for project and issue management.  Assign labels to github issues and assign issues to milestones.  Use github wiki for more detailed project documentation.
 
 ## Issues, Approaches, and Next Steps
