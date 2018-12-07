@@ -36,5 +36,7 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Core team members responsible for the stability, health and direction of the project are chosen based on meritocracy according to their contributions. This prevents a monolithic culture and provides a roadmap for engagement.  See [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) in the Milestone 2 report.
 * Establish a Code of Conduct that sets expectations for the behavior of all contributors on how to engage with each other on a daily basis. See Apache's [Code of Conduct](http://apache.org/foundation/policies/conduct.html) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
 * Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator).
+* Provide channels of communication with someone monitoring them to increase sense of community and involvement. 
+ Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, etc.  Set a service level guideline for responding to issues. 
 
 ## Issues, Approaches, and Next Steps
