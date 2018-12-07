@@ -35,6 +35,6 @@ Finally we will need to identify issues, approaches and next steps.  For example
 
 ## Recommended Engagement Practices
 * Core team members responsible for the stability, health and direction of the project are chosen based on meritocracy according to their contributions. This prevents a monolithic culture and provides a roadmap for engagement.  See [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) in the Milestone 2 report.
-* Establish a Code of Conduct that sets expectations for the behavior of all contributors that outlines how to engage on a daily basis. See Apache's [Code of Conduct](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
+* Establish a Code of Conduct that sets expectations for the behavior of all contributors on how to engage with each other on a daily basis. See Apache's [Code of Conduct](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
 
 ## Issues, Approaches, and Next Steps
