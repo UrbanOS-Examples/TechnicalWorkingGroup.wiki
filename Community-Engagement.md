@@ -28,7 +28,6 @@ Finally we will need to identify issues, approaches and next steps.  For example
 ### Roles
 * Developer
 * Data Curator
-* Software and Data Architects
 * QA analysts
 * Project Managers
 * Decision Makers (Directors, Business and Government leaders)
