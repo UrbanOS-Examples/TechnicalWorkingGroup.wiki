@@ -34,6 +34,6 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Decision Makers (Directors, Business and Government leaders)
 
 ## Recommended Engagement Practices
-
+* Core team members responsible for the stability, health and direction of the project are chosen based on meritocracy based on their contributions, preventing a monolithic culture.  See [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) in the Milestone 2 report.
 
 ## Issues, Approaches, and Next Steps
