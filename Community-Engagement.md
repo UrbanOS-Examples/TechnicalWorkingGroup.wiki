@@ -8,9 +8,32 @@ Table of Contents:
 ---
 
 ## Background
+This is document is in DRAFT form.  The ongoing discussion is being tracked in issue [#17](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/17).  
+
+As part developing an open source footprint for the SmartCity Columbus (SC) we have been asked how to provide recommendations on how to engage and manage the community.  There are actually multiple communities to consider.  This document will identify Communities that SC believes it needs to engage with, ranging from the SC Operating System (OS) community where engagement has already begun to commercial communities as applicable.
+
+We must also target the roles and personas we wish to engage with. The recommended practices must align with real world problems being faced by these actors such as the need for innovation from decision makers in higher education or making it easier for developers to contribute code.  We can pull from the [Model Orgs](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) wiki page, the [Milestone #2 Report](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report) (contributions, code of conduct, templates and social contract parts), and external sources to identify these practices.
+
+Finally we will need to identify issues, approaches and next steps.  For example, the decision on licensing will impact engagement (forking, etc.) and we cannot fully engage until those details are worked out.  This is to be considered a living document for the life of the project.  Change is expected and welcomed.
 
 ## Communities and Roles
 
+### Communities
+* SC OS
+* City of Columbus
+* Other cities and regional governments
+* Educational entities
+* Third Parties (NGOs, Commercial entities)
+
+### Roles
+* Developer
+* Data Curator
+* Software and Data Architects
+* QA analysts
+* Project Managers
+* Decision Makers (Directors, Business and Government leaders)
+
 ## Recommended Engagement Practices
+
 
 ## Issues, Approaches, and Next Steps
