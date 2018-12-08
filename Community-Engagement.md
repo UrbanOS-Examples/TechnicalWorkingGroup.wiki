@@ -40,6 +40,8 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Provide channels of communication with someone monitoring them to increase sense of community and involvement. 
  Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, bug reports by users, etc.  Set a service level guideline for responding to issues. 
 * Provide extensive documentation to prevent frustration and attrition for users and contributors.  This includes a .README [template](https://guides.github.com/features/wikis/), [contribution guidelines](https://help.github.com/articles/setting-guidelines-for-repository-contributors/) and [pull request workflow](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model).
-* Provide a structure for project and issue management.  Assign labels to github issues and assign issues to milestones.  Use github wiki for more detailed project documentation.
+* To increase engagement and productivity provide a structure for project and issue management.  Assign labels to github issues and assign issues to milestones.  Use github wiki for more detailed project documentation.
+* Reach out to communities through meet-ups and hackathons to increase knowledge, innovation and contribution.
+* Reach out to decision makers through targeted communication to community based channels including internet, industry publications and conferences.
 
 ## Issues, Approaches, and Next Steps
