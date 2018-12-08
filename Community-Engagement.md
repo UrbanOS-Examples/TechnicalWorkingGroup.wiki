@@ -39,12 +39,12 @@ Finally we will need to identify issues, approaches and next steps.  For example
 
 ## Recommended Engagement Practices
 ### Promote a lightweight decentralized governance that embodies Open Source Principles
-* Ensure that SC OS adheres to OSI's [Open Source Definition](https://opensource.org/osd)
+* Ensure that SC OS adheres to OSI's [Open Source Definition](https://opensource.org/osd).
 * Core team members responsible for the stability, health and direction of the project are chosen based on meritocracy according to their contributions. This prevents a monolithic culture and provides a roadmap for engagement.  See [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) in the Milestone 2 report.
 * Establish a Code of Conduct that sets expectations for the behavior of all contributors on how to engage with each other on a daily basis. See Apache's [Code of Conduct](http://apache.org/foundation/policies/conduct.html) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
 ### Create an outreach program for targeted communities and roles within those communities
-* Continue to define communities and their problems along with roles,
-* Continue and accelerate engagement with SC OS community.  Illicit feedback on work to date and final report and take from good practices used by this community.
+* Continue to define communities, roles and their problems.
+* Continue and accelerate engagement with SC OS community.  Elicit feedback on work to date and final report and take from good practices used by this community.
 * Reach out to communities through meet-ups and hackathons to increase knowledge, innovation and contribution.
 * Reach out to decision makers through targeted communication to community based channels including internet, industry publications and conferences.
 ### Provide a good user experience through active management / documentation / anticipating problems
