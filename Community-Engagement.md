@@ -5,8 +5,9 @@ Table of Contents:
 * [Recommended Engagement Practices](#recommended-engagement-practices)
    * [Promote a lightweight decentralized governance that embodies Open Source Principles](#promote-a-lightweight-decentralized-governance-that-embodies-open-source-principles)
    * [Create an outreach program for targeted communities and roles within those communities](#create-an-outreach-program-for-targeted-communities-and-roles-within-those-communities)
-   * [Provide a good user experience through active management / documentation / anticipating problems](#provide-a-good-user-experience-through-active-management--documentation--anticipating-problems)
+   * [Provide a good user experience through active management / documentation / communication](#provide-a-good-user-experience-through-active-management--documentation--anticipating-problems)
    * [Provide a structured on-boarding and project management framework](#provide-a-structured-onboarding-and-project-management-framework)
+   * [Ensure that licensing decisions do not create barriers to community engagement](#ensure-that-licensing-decisions-do-not-create-barriers-to-community-engagement)
 * [Issues, Approaches, and Next Steps](#issues-approaches--and-next-steps)
 
 ---
@@ -14,7 +15,7 @@ Table of Contents:
 ## Background
 This is document is in DRAFT form.  The ongoing discussion is being tracked in issue [#17](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/17).  
 
-As part of developing an open source footprint for the SmartCity Columbus (SC) we have been asked to provide recommendations on how to engage and manage the community.  There are actually multiple communities to consider.  This document will identify Communities that SC believes it needs to engage with, ranging from the SC Operating System (OS) community where engagement has already begun to commercial communities as applicable.
+As part of developing an open source footprint for the SmartCity Columbus known as Scos, we have been asked to provide recommendations on how to engage and manage the community.  There are actually multiple communities to consider.  This document will identify Communities that SC believes it needs to engage with, ranging from the SmartCity Columbus Operating System (SmartColumbusOS) community where engagement has already begun to commercial communities as applicable.
 
 We must also target the roles and personas we wish to engage with. The recommended practices must align with real world problems being faced by these actors such as the need for innovation from decision makers in higher education or making it easier for developers to contribute code.  We can pull from the [Model Orgs](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) wiki page, the [Milestone #2 Report](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report) (contributions, code of conduct, templates and social contract parts), and external sources to identify these practices.
 
@@ -23,7 +24,7 @@ Finally we will need to identify issues, approaches and next steps.  For example
 ## Communities and Roles
 
 ### Communities
-* SC OS
+* SmartColumbusOS
 * City of Columbus
 * Other cities and regional governments
 * Educational entities
@@ -39,23 +40,24 @@ Finally we will need to identify issues, approaches and next steps.  For example
 
 ## Recommended Engagement Practices
 ### Promote a lightweight decentralized governance that embodies Open Source Principles
-* Ensure that SC OS adheres to OSI's [Open Source Definition](https://opensource.org/osd).
+* Ensure that Scos adheres to OSI's [Open Source Definition](https://opensource.org/osd).
 * Core team members responsible for the stability, health and direction of the project are chosen based on meritocracy according to their contributions. This prevents a monolithic culture and provides a roadmap for engagement.  See [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report#core-team-membership) in the Milestone 2 report.
 * Establish a Code of Conduct that sets expectations for the behavior of all contributors on how to engage with each other on a daily basis. See Apache's [Code of Conduct](http://apache.org/foundation/policies/conduct.html) and [Anti-harassment policy](http://apache.org/foundation/policies/anti-harassment.html)
 ### Create an outreach program for targeted communities and roles within those communities
 * Continue to define communities, roles and their problems.
-* Continue and accelerate engagement with SC OS community.  Elicit feedback on work to date and final report and take from good practices used by this community.
+* Continue and accelerate engagement with the SmartColumbusOS community.  Elicit feedback on work to date and final report and take from good practices used by this community.
 * Reach out to communities through meet-ups and hackathons to increase knowledge, innovation and contribution.
 * Reach out to decision makers through targeted communication to community based channels including internet, industry publications and conferences.
-### Provide a good user experience through active management / documentation / anticipating problems
+### Provide a good user experience through active management / documentation / communication
 * Define personas and problem statements.
-* Provide extensive documentation to prevent frustration and attrition for users and contributors.  This includes a .README [template](https://guides.github.com/features/wikis/), [contribution guidelines](https://help.github.com/articles/setting-guidelines-for-repository-contributors/) and [pull request workflow](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model).
+* Provide extensive documentation to prevent frustration and attrition for users and contributors.  This includes a .README [template](https://guides.github.com/features/wikis/), [contribution guidelines](https://help.github.com/articles/setting-guidelines-for-repository-contributors/),[pull request workflow](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model) and [release notes](https://www.elastic.co/guide/en/elasticsearch/reference/6.4/es-release-notes.html).
 * Provide monitored channels of communication to increase sense of community and involvement. 
  Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, bug reports by users, etc.  Set a service level guideline for responding to issues.
-* Make licensing decisions that consider both how other OS communities use the SC OS codebase and how the SC OS use the codebases of other communities.  This includes issues such as forking, license compatibility, etc.
 ### Provide a structured onboarding and project management framework
 * Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator).
 * Provide a structured yet collaborate and consensus-based distributed project management framework.  See Apache's Project Management and Collaboration [framework](http://apache.org/foundation/how-it-works.html#management) as an example.
 * To increase engagement and productivity provide a structure for project and issue management.  For example, (1) assign labels to github issues and assign issues to milestones and (2)use github wiki for more detailed project documentation.
-
+### Ensure that licensing decisions do not create barriers to community engagement
+* Make licensing decisions that consider both how other OS communities use Scos codebases and how Scos use the codebases of other open source communities.  This includes issues such as forking, license compatibility, etc.
+* Consider licensing for SmartColumbusOS data.  For example, the OpenStreetMap foundation uses the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
 ## Issues, Approaches, and Next Steps
