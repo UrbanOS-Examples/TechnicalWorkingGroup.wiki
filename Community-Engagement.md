@@ -8,7 +8,7 @@ Table of Contents:
    * [Provide a good user experience through active management / documentation / communication](#provide-a-good-user-experience-through-active-management--documentation--communication)
    * [Provide a structured on-boarding and project management framework](#provide-a-structured-onboarding-and-project-management-framework)
    * [Ensure that licensing decisions do not create barriers to community engagement](#ensure-that-licensing-decisions-do-not-create-barriers-to-community-engagement)
-* [Issues, Approaches, and Next Steps](#issues-approaches--and-next-steps)
+* [Issues / Approaches / Next Steps](#issues--approaches--next-steps)
 
 ---
 
@@ -60,6 +60,8 @@ Finally we will need to identify issues, approaches and next steps.  For example
 ### Ensure that licensing decisions do not create barriers to community engagement
 * Make licensing decisions that consider both how other OS communities use Scos codebases and how Scos use the codebases of other open source communities.  This includes issues such as forking, license compatibility, etc.
 * Consider licensing for SmartColumbusOS data.  For example, the OpenStreetMap foundation uses the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
-## Issues, Approaches, and Next Steps
+## Issues / Approaches / Next Steps
 ### Issues
 * We need to clarify if the intent that the SmartColumbusOS communities be 'open source from the start" or bolted on later.  The Scode group is adopting many open source principles.  Is the same true for the software vendors? 
+### Approaches
+### Next Steps
