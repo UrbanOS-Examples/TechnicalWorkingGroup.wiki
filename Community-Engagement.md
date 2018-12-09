@@ -61,3 +61,5 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Make licensing decisions that consider both how other OS communities use Scos codebases and how Scos use the codebases of other open source communities.  This includes issues such as forking, license compatibility, etc.
 * Consider licensing for SmartColumbusOS data.  For example, the OpenStreetMap foundation uses the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
 ## Issues, Approaches, and Next Steps
+### Issues
+* We need to clarify if the intent that the SmartColumbusOS communities be 'open source from the start" or bolted on later.  The Scode group is adopting many open source principles.  Is the same true for the software vendors? 
