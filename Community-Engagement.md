@@ -5,7 +5,7 @@ Table of Contents:
 * [Recommended Engagement Practices](#recommended-engagement-practices)
    * [Promote a lightweight decentralized governance that embodies Open Source Principles](#promote-a-lightweight-decentralized-governance-that-embodies-open-source-principles)
    * [Create an outreach program for targeted communities and roles within those communities](#create-an-outreach-program-for-targeted-communities-and-roles-within-those-communities)
-   * [Provide a good user experience through active management / documentation / communication](#provide-a-good-user-experience-through-active-management--documentation--anticipating-problems)
+   * [Provide a good user experience through active management / documentation / communication](#provide-a-good-user-experience-through-active-management--documentation--communication)
    * [Provide a structured on-boarding and project management framework](#provide-a-structured-onboarding-and-project-management-framework)
    * [Ensure that licensing decisions do not create barriers to community engagement](#ensure-that-licensing-decisions-do-not-create-barriers-to-community-engagement)
 * [Issues, Approaches, and Next Steps](#issues-approaches--and-next-steps)
