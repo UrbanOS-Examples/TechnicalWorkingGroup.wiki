@@ -21,8 +21,10 @@ Each deliverable / milestone will have some set of requirements. These requireme
 
 # Flow for work
 
-Generally speaking we are tracking each deliverable in 1 or more issues ( it may be necessary to break a larger issue into smaller workable units ). The over-all outcome for each deliverable will be a document of some kind. We have chosen as a group to consolidate these documents into [our wiki](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki). Additional information on working with the wiki is somewhat out of scope - reference [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) for details.
+Generally speaking we are tracking each deliverable in 1 or more issues ( it may be necessary to break a larger issue into smaller workable units ). The overall outcome for each deliverable will be a document of some kind. We have chosen as a group to consolidate these documents into [our wiki](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki). Additional information on working with the wiki is somewhat out of scope - reference [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) for details.
 
 These wiki documents are intended to be a summarization of the discussion held within the context of the issue(s). The role of the primary document writer is to consolidate the information in its raw state ( eg, comments on the issue ) into a distilled format meant for consumption by ourselves and/or the community. 
 
 Practically speaking not every part of the discussion in these issues will make it to the final document. We should link to the issue(s) from the start of the document to preserve access to these thoughts / ideas - there may be points missed during the consolidation process.
+
+The discussions can happen in many formats - Slack / chat, video conference, in person etc. The preference should always be to summarize these off-issue discussions as a comment to the issue and / or capturing as part of a wiki document. There should always be a preference for preservation within the issue as this provides details as to when things were discussed. This could also, for instance, relate to check-in meetings and capturing as part of meeting notes posted to the wiki.
