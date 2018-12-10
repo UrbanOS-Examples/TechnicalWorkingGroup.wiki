@@ -1,6 +1,5 @@
 Note, this is still under construction. At this point code commit, core team and release pipeline are covered pretty well and likely only will receive grammatical corrections.
 
-Still need to work on the community engagement recommendation
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
@@ -9,6 +8,7 @@ Still need to work on the community engagement recommendation
 - [Core team membership, commit access and release pipeline](#core-team-membership-commit-access-and-release-pipeline)
 	- [Core team membership](#core-team-membership)
 	- [Release pipeline](#release-pipeline)
+- [Community Engagement Recommendations](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Community-Engagement)
 
 <!-- /TOC -->
 ---
