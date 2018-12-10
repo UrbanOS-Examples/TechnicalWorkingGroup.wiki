@@ -15,16 +15,16 @@ Table of Contents:
 ## Background
 This is document is in DRAFT form.  The ongoing discussion is being tracked in issue [#17](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/17).  
 
-As part of developing an open source footprint for the SmartCity Columbus known as Scos, we have been asked to provide recommendations on how to engage and manage the community.  There are actually multiple communities to consider.  This document will identify Communities that SC believes it needs to engage with, ranging from the SmartCity Columbus Operating System (SmartColumbusOS) community where engagement has already begun to commercial communities as applicable.
+Being open source is and has been part of the SmartCity Columbus Operating System (SmartColumbusOS) charter. As part of developing an open source footprint for SmartCity Columbus (Scos), we have been asked to provide recommendations on how to engage and manage the community.  There are actually multiple communities to consider.  This document will identify Communities that SC believes it needs to engage with, ranging from the SmartCity Columbus Operating System (SmartColumbusOS) community where engagement has already begun to commercial communities as applicable.
 
-We must also target the roles and personas we wish to engage with. The recommended practices must align with real world problems being faced by these actors such as the need for innovation from decision makers in higher education or making it easier for developers to contribute code.  We can pull from the [Model Orgs](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) wiki page, the [Milestone #2 Report](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report) (contributions, code of conduct, templates and social contract parts), and external sources to identify these practices.
+We must also target the roles and personas we wish to engage with. The recommended practices must align with real world problems being faced by these actors such as the need for innovation from decision makers in higher education or making it easier for developers to contribute code.  We can pull from the [Model Orgs](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) wiki page, the [Milestone #2 Report](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Milestone-2-report) (contributions, code of conduct, templates and social contract parts), and external sources to identify these practices.  These practices may be sited with the understanding that they are examples of good practices and mileage and process overhead may vary.
 
 Finally we will need to identify issues, approaches and next steps.  For example, the decision on licensing will impact engagement (forking, etc.) and we cannot fully engage until those details are worked out.  This is to be considered a living document for the life of the project.  Change is expected and welcomed.
 
 ## Communities and Roles
 
 ### Communities
-* SmartColumbusOS
+* SmartColumbusOS (includes software contractors and volunteer contributors)
 * City of Columbus
 * Other cities and regional governments
 * Educational entities
@@ -32,7 +32,7 @@ Finally we will need to identify issues, approaches and next steps.  For example
 
 ### Roles
 * User
-* Developer
+* Developer 
 * Data Curator
 * QA analysts
 * Project Managers
@@ -54,14 +54,20 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Provide monitored channels of communication to increase sense of community and involvement. 
  Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, bug reports by users, etc.  Set a service level guideline for responding to issues.
 ### Provide a structured onboarding and project management framework
-* Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator).
+* The frameworks provided must ensure that new participants are welcomed, and have meaningful ways to engage on useful work with as few barriers as possible while still providing a minimum amount of structure.  
+* Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator) as an example.
 * Provide a structured yet collaborate and consensus-based distributed project management framework.  See Apache's Project Management and Collaboration [framework](http://apache.org/foundation/how-it-works.html#management) as an example.
-* To increase engagement and productivity provide a structure for project and issue management.  For example, (1) assign labels to github issues and assign issues to milestones and (2)use github wiki for more detailed project documentation.
+* Increase engagement and productivity by providing a structure for project and issue management.  For example, (1) assign labels to github issues and assign issues to milestones and (2)use github wiki for more detailed project documentation.  These are things we have learned from using github for our collaborative work.
 ### Ensure that licensing decisions do not create barriers to community engagement
-* Make licensing decisions that consider both how other OS communities use Scos codebases and how Scos use the codebases of other open source communities.  This includes issues such as forking, license compatibility, etc.
+* Make licensing decisions that consider both how other OS communities use Scos codebases and how Scos use the codebases of other open source communities.  This includes issues such as [forking](https://en.wikipedia.org/wiki/Fork_(software_development)), [license compatibility](http://janelia-flyem.github.io/licenses.html), etc.
 * Consider licensing for SmartColumbusOS data.  For example, the OpenStreetMap foundation uses the [Open Database License](https://en.wikipedia.org/wiki/Open_Database_License)
 ## Issues / Approaches / Next Steps
 ### Issues
-* We need to clarify if the intent that the SmartColumbusOS communities be 'open source from the start" or bolted on later.  The Scode group is adopting many open source principles.  Is the same true for the software vendors? 
 ### Approaches
 ### Next Steps
+* For current TWG Phase
+   * Elicit feedback from SmartColumbusOS on work to date and final report and take from good practices used by this community.
+      * Elicit problems statements and feedback regarding forking and license compatibility for the milestone 3 license deliverable from SmartColumbusOS, i.e, SCode and software vendors.
+* For future TWG Phases (portions may be completed in this phase)
+   * Continue to define communities, roles and their problems.
+   * Define personas for community roles and their problem statements. 
