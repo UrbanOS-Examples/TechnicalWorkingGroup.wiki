@@ -89,3 +89,48 @@ Outside of the generic "release early, release often" we do not have specific re
 #### unit and functional tests
 
 When appropriate ( eg, source code, operations code etc ) repositories must contain unit and/or functional tests. Prior to a project being given a [release](https://help.github.com/articles/creating-releases/) these tests must be 100% passing. There should also be some measure of coverage / completeness of the testing.
+
+---
+
+# Rough content for the slides. Note these may be tweaked and cleaned up in the final ;)
+
+## Core team member qualifications
+
+1. Has commit / merge access to the repository
+1. Responsible for stability, health and direction of the project
+1. Responsible for ensuring quality of
+   * Code
+   * Documentation
+   * Security
+   * Unit and functional testing
+1. Upholds the code of conduct
+1. Community reach-out
+   * Meetups, mentoring etc
+   * Seeks out / recruits new core members as needed
+1. We should likely start with existing developers and TWG technical members as a seed
+   * We should look to have 1+ core member **not** be exclusively scos developers
+1. We need to think about a succession plan to allow core member rotations
+
+## Release cadence
+
+1. Release early and often
+   * Value smaller incremental deliveries / releases over larger
+1. We should avoid waterfall delivery
+   * Especially of multiple projects / code repositories at the same time
+1. Set sensible milestones for releases
+   * Features
+   * Bug-fixes
+   * Reported issues
+1. Allow for shortened release cycle when appropriate
+   * Especially for security related exposures
+1. All unit / functional tests must be passing
+1. Advertise and track test coverage
+
+## Growing the core for a project
+
+We are looking for qualifications. **Examples**:
+1. Regular contribution of issues, pull requests, documentation, promotion with the communities etc
+1. Collaboration on issues, pull requests with other contributors
+1. Willingness to make modifications to contributions prior to being accepted
+1. Politeness in dialog within the community ( issues, wiki documentation etc )
+1. Expressed interest in a more active role within the project
