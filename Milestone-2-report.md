@@ -42,6 +42,8 @@ These were discussed in detail in the following issues:
 
 ### Core team membership
 
+Note, the content below has been copied over to [Core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Core-team-membership) in the wiki.
+
 As suggested in the [Model organizations](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) wiki we should look to function by a [meritocracy](https://en.wikipedia.org/wiki/Meritocracy). 
 
 This core team membership first needs a bootstrap. The previous recommendation to start with members of the core development team and technical working group members is a logical first step. This can be done organization wide and/or within each git project - eg delegation of duties.
