@@ -6,7 +6,7 @@ Table of Contents:
    * [Promote a lightweight decentralized governance that embodies Open Source Principles](#promote-a-lightweight-decentralized-governance-that-embodies-open-source-principles)
    * [Create an outreach program for targeted communities and roles within those communities](#create-an-outreach-program-for-targeted-communities-and-roles-within-those-communities)
    * [Provide a good user experience through active management / documentation / communication](#provide-a-good-user-experience-through-active-management--documentation--communication)
-   * [Provide a structured on-boarding and project management framework](#provide-a-structured-onboarding-and-project-management-framework)
+   * [Provide a structured intake and project management framework with minimum barrier to entry](#provide-a-structured-intake-and-project-management-framework-with-minimum-barrier-to-entry) 
    * [Ensure that licensing decisions do not create barriers to community engagement](#ensure-that-licensing-decisions-do-not-create-barriers-to-community-engagement)
 * [Issues / Approaches / Next Steps](#issues--approaches--next-steps)
 
@@ -53,7 +53,7 @@ Finally we will need to identify issues, approaches and next steps.  For example
 * Provide extensive documentation to prevent frustration and attrition for users and contributors.  This includes a .README [template](https://guides.github.com/features/wikis/), [contribution guidelines](https://help.github.com/articles/setting-guidelines-for-repository-contributors/),[pull request workflow](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model) and [release notes](https://www.elastic.co/guide/en/elasticsearch/reference/6.4/es-release-notes.html).
 * Provide monitored channels of communication to increase sense of community and involvement. 
  Allow for answering of questions, seeking consensus, intake of new project ideas, input to new features, bug reports by users, etc.  Set a service level guideline for responding to issues.
-### Provide a structured onboarding and project management framework
+### Provide a structured intake and project management framework with minimum barrier to entry
 * The frameworks provided must ensure that new participants are welcomed, and have meaningful ways to engage on useful work with as few barriers as possible while still providing a minimum amount of structure.  
 * Support innovation and increase the contributor base by having an intake process for filtering projects and mentoring new teams on the SC OS ways of working.  See Apache's [Foundation Incubator](http://apache.org/foundation/how-it-works.html#incubator) as an example.
 * Provide a structured yet collaborate and consensus-based distributed project management framework.  See Apache's Project Management and Collaboration [framework](http://apache.org/foundation/how-it-works.html#management) as an example.
