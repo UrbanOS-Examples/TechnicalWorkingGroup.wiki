@@ -28,7 +28,7 @@ We have discussed the what we feel is the process for code commit within the fol
 1. [#7](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/7) - [Pull Request Model](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model)
 1. [#4](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/4) - Develop contribution guide
 
-The content [Christopher McClellan](https://github.com/rubberduck203) came up with in his [Pull Request Model](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model) mostly covers the objective. 
+The content in [Pull Request Model](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model) mostly covers the objective. 
 
 The only addition is that we recommend following up in the future with a template [contributions.md](https://help.github.com/articles/setting-guidelines-for-repository-contributors/) , [code of conduct](https://opensource.guide/code-of-conduct/) and issue and pull request [templates](https://help.github.com/articles/using-templates-to-encourage-high-quality-issues-and-pull-requests-in-your-repository) for use on all projects. This is more efficient and consistent across each of the projects versus making each project have its own ( obviously, allowing for customization ).
 
