@@ -78,4 +78,14 @@ One thing we should also look to address is core team membership succession plan
 
 ### Release pipeline
 
-Release early, release often. Smaller incremental releases are generally easier to consume than big huge releases. A CI tool can ensure the code works as desired by passing tests, and then produce a releasable artifact.
+The easiest way to summarize the release pipele - Release early, release often. Smaller incremental releases are generally easier to consume than big huge releases. A CI tool can ensure the code works as desired by passing tests, and then produce a releasable artifact.
+
+We should look to implement the structure described within [Community Engagement](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Community-Engagement) and the recommendations from [Model Organizations](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations#who-might-we-model-after) recommendations.
+
+#### Release cadence
+
+Outside of the generic "release early, release often" we do not have specific recommendations. Thought should be put into setting sensible milestones and determining what features / bug fixes will be included and picking a date accordingly. Special care should also be placed upon submitted issues against each project. If the severity warrants a more rapid release or to address security related issues this can and should be done.
+
+#### unit and functional tests
+
+When appropriate ( eg, source code, operations code etc ) repositories must contain unit and/or functional tests. Prior to a project being given a [release](https://help.github.com/articles/creating-releases/) these tests must be 100% passing. There should also be some measure of coverage / completeness of the testing.
