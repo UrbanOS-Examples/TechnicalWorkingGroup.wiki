@@ -11,11 +11,11 @@ The purpose of this document is to concisely define criteria to evaluate the ope
 
 ## Copyleft license
 
-"Copyleft" refers to licenses that allow derivative works but require them to use the same license as the original work.
+["Copyleft"](https://en.wikipedia.org/wiki/Copyleft) refers to licenses that allow derivative works but require them to use the same license as the original work.
 
 ## Permissive license 
 
-A "permissive" license is simply a non-copyleft open source license — one that guarantees the freedoms to use, modify, and redistribute, but that permits proprietary derivative works. 
+A ["permissive" license](https://en.wikipedia.org/wiki/Permissive_software_licence) is simply a non-copyleft open source license — one that guarantees the freedoms to use, modify, and redistribute, but that permits proprietary derivative works. 
 
 ## Contributor License Agreement (CLA)
 
