@@ -35,12 +35,12 @@ Criteria can apply to all the categories of software mentioned in the [Licensing
 
 | Criteria | Description | TWG Preference | Notes
 | --- | --- | --- | --- |
-| Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Permissive is preferred to Copyleft.  The default is no restrictions. | If we decide we don't want to allow the code ending up in a proprietary codebase we will reconsider (applies throughout)|
-| Distribution | Distribution of the code to third parties, e.g., commercial, government, and NGO entities. | Permissive is preferred to Copyleft.  The default is no restrictions. | |
-| Modification | Modification of the code by a licensee | Permissive is preferred to Copyleft.  The default is no restrictions. | |
-| Patent Grant | Protection of licensees from patent claims made by code contributors regarding their contribution, and protection of contributors from patent claims made by licensees | Patent Grant is required | Could be accomplished through add-on Contributor License Agreement. |
+| Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) |Yes | If we decide we don't want to allow the code ending up in a proprietary codebase we will reconsider (applies throughout)|
+| Distribution | Distribution of the code to third parties, e.g., commercial, government, and NGO entities. | Yes | |
+| Modification | Modification of the code by a licensee | Yes | |
+| Patent Grant | Protection of licensees from patent claims made by code contributors regarding their contribution, and protection of contributors from patent claims made by licensees | Yes | Could be accomplished through add-on Contributor License Agreement. |
 | Private Use | Whether modification to the code must be shared with the community or may be used privately (e.g. internal use by a corporation) | Yes | Supported by our top 4 candidate licenses. |
-| Sub-licensing | Whether modified code may be licensed under a different license (for example a copyright) or must retain the same license under which it was provided | Permissive is preferred to Copyleft.  The default is no restrictions.| |
-| Trademark Grant | Use of trademarks associated with the licensed code or its contributors by a licensee | No? | Could be accomplished through add-on Contributor License Agreement.|
+| Sub-licensing | Whether modified code may be licensed under a different license (for example a copyright) or must retain the same license under which it was provided | Yes | |
+| Trademark Grant | Use of trademarks associated with the licensed code or its contributors by a licensee | No | Could be accomplished through add-on Contributor License Agreement.|
 | License Compatibility | The extent to which the Scos license allows combining with software of other other communities as both a consumer and a provider | More compatibility is better| See the [FLOSS license slide](https://dwheeler.com/essays/floss-license-slide.html) for a compatibility graph of popular licenses. |
 | License Adoption | The adoption of the license in open source projects | all things being equal, prefer a license with more uptake and/or favorable trend lines | see [Top Open Source Licenses in 2018: Trends and Predictions](https://resources.whitesourcesoftware.com/blog-whitesource/top-open-source-licenses-trends-and-predictions)|
