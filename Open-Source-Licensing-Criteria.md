@@ -23,7 +23,7 @@ The original contributor retains copyright ownership of their contributions, but
 
 ## License Compatibility
 
-License compatibility is a legal framework that allows for pieces of software with different software licenses to be distributed together. The need for such a framework arises because the different licenses can contain contradictory requirements, rendering it impossible to legally combine source code from separately-licensed software in order to create and publish a new program.  See the [FLOSS license slide](https://dwheeler.com/essays/floss-license-slide.html) for a compatibility graph of popular licenses.  It is important to look at both how compatible other the licenses used by other other communities are with Scos codebases and how compatible Scos is with the codebases of other open source communities
+License compatibility is a legal framework that allows for pieces of software with different software licenses to be distributed together. The need for such a framework arises because the different licenses can contain contradictory requirements, rendering it impossible to legally combine source code from separately-licensed software in order to create and publish a new program.  See the [FLOSS license slide](https://dwheeler.com/essays/floss-license-slide.html) for a compatibility graph of popular licenses.  
 
 # Criteria
 
@@ -43,4 +43,4 @@ Criteria can apply to all the categories of software mentioned in the [Licensing
 | Sub-licensing | Whether modified code may be licensed under a different license (for example a copyright) or must retain the same license under which it was provided | Permissive is preferred to Copyleft.  The default is no restrictions.| |
 | Trademark Grant | Use of trademarks associated with the licensed code or its contributors by a licensee | No? | Could be accomplished through add-on Contributor License Agreement.|
 | License Compatibility | The extent to which the Scos license allows combining with software of other other communities as both a consumer and a provider | More compatibility is better| See the [FLOSS license slide](https://dwheeler.com/essays/floss-license-slide.html) for a compatibility graph of popular licenses. |
-| License Adoption | The adoption of the license in open source projects | all things being equal, prefer a license with more uptake and/or favorable trendlines | see [Open Source License trends 2016 versus 2017](https://resources.whitesourcesoftware.com/blog-whitesource/open-source-licensing-trends-2017-vs-2016)|
+| License Adoption | The adoption of the license in open source projects | all things being equal, prefer a license with more uptake and/or favorable trend lines | see [Top Open Source Licenses in 2018: Trends and Predictions](https://resources.whitesourcesoftware.com/blog-whitesource/top-open-source-licenses-trends-and-predictions)|
