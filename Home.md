@@ -13,7 +13,7 @@ Develop, document and present our working group's recommendations on open source
 2. List or [risks and downsides](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Risks-and-Downsides) related to Open Source. with potential ways to mitigate those risks 
 3. Identify [model organizations](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Model-Organizations) that do open source well
 4. Identify a process for [code commit](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Pull-Request-Model), [core team membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Core-team-membership), release pipeline
-5. Recommendation on how to engage and manage the community
+5. Recommendation on how to [engage and manage](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Community-Engagement) the community
 6. Suggestions for how to grow the community of contributors
 
 **Schedule of milestones for reporting out on deliverables**
