@@ -1,14 +1,14 @@
 See [Issue 15](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/15)
 
-1. The SmartColumbusOS Technical Working Group has created [Criteria Based License Evaluation](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Criteria-Based-License-Evaluation) including TWG preferences.  Does this evaluation cover terms and conditions related to the City and other government agencies?   
-2. The [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) is a good candidate based on our evaluation as it is a permissive license that includes Patent Grant.  Is this license a good match for Smart Columbus legally?  
-4. Do you have any insight on trademark grants?   Would we allow someone to use the SmartColumbus logo to represent the work? (as opposed to allowing 'powered by SmartColumbus' along with the logo).  If we did, that would rule out the Apache 2.0 license.
-6. Does MIT's lack of restrictions implicitly cover a patent grant? See [article](https://opensource.com/article/18/3/patent-grant-mit-license).  If not, would a CLA that requires the contributor to provide a patent grant be sufficient to cover the issue?
-3. A CLA makes sure the contributor whether has the right to submit the code and that the contribution is compatible with the license.  See the Apache 2.0 [Individual CLA](http://apache.org/licenses/icla.pdf) and the Apache 20 [Corporate CLA](https://www.apache.org/licenses/cla-corporate.txt).    
-   * Do these CLAs meet the IP and legal needs for Smart Columbus?  If not, what changes are required?  
-   * Is the legal team prepared to create a CLA? 
+*  The SmartColumbusOS Technical Working Group has created [Criteria Based License Evaluation](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Criteria-Based-License-Evaluation) including TWG preferences.  Does this evaluation cover terms and conditions related to the City and other government agencies?   
+*  The [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) is a good candidate based on our evaluation as it is a permissive license that includes Patent Grant.  Is this license a good match for Smart Columbus legally?  
+* Do you have any insight on trademark grants?   Would we allow someone to use the SmartColumbus logo to represent the work? (as opposed to allowing 'powered by SmartColumbus' along with the logo).  If we did, that would rule out the Apache 2.0 license.
+*  Does MIT's lack of restrictions implicitly cover a patent grant? See [article](https://opensource.com/article/18/3/patent-grant-mit-license).  If not, would a CLA that requires the contributor to provide a patent grant be sufficient to cover the issue?
+*  A Contributor Licensed Agreement (CLA) makes sure the contributor whether has the right to submit the code and that the contribution is compatible with the license.  See the Apache 2.0 [Individual CLA](http://apache.org/licenses/icla.pdf) and the Apache 20 [Corporate CLA](https://www.apache.org/licenses/cla-corporate.txt).  Do these CLAs meet the IP and legal needs for Smart Columbus?  If not, what changes are required?  
 
-5. Related to the recommendations in [Core Team Membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Core-team-membership) are we allowed to take action against abusive community members? These actions would be similar to a strikes policy ( yet to be determined ) where we eventually ban someone. This ban would constitute the individual not being welcome at events, being blocked to comment on pull requests and issues etc.
-7. If we augment CLAs or roll our own license would the legal team be able to ascertain the impact on compatibility with other licenses?  High compatibility, especially with GPL 3.0, is desirable as open source communities are distributed.
+Additional questions that are deferred for now 
+
+*  Related to the recommendations in [Core Team Membership](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Core-team-membership) are we allowed to take action against abusive community members? These actions would be similar to a strikes policy ( yet to be determined ) where we eventually ban someone. This ban would constitute the individual not being welcome at events, being blocked to comment on pull requests and issues etc.
+*  If we augment CLAs or roll our own license would the legal team be able to ascertain the impact on compatibility with other licenses?  High compatibility, especially with GPL 3.0, is desirable as open source communities are distributed.
 
 
