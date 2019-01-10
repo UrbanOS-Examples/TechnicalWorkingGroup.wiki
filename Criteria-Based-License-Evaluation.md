@@ -16,6 +16,18 @@ based on criteria defined in the [Open Source Licensing Criteria wiki page](http
 * Make Recommendations for the application open source license
 
 # Evaluation
+
+| Criteria | Description | TWG Preference | Apache 2.0 | GPLv3 | LGPLv3 | MIT |
+| --- | --- | --- | --- | --- | --- |
+| Linking | Linking of the licensed code with code licensed under a different license (e.g. when the code is provided as a library) | Yes | Yes | GPL v3 compatible only | Yes, with restrictions | Yes |
+| Distribution | Distribution of the code to third parties, e.g., commercial, government, and NGO entities. | Yes | Yes | Copylefted | Copylefted | Yes |
+| Modification | Modification of the code by a licensee | Yes | Yes | Copylefted | Copylefted | Yes |
+| Patent Grant | Protection of licensees from patent claims made by code contributors regarding their contribution, and protection of contributors from patent claims made by licensees | Yes | Yes | Yes | Yes | Not explicitly |
+| Private Use | Whether modification to the code must be shared with the community or may be used privately (e.g. internal use by a corporation) | Yes | Yes | Yes | Yes | Yes | 
+| Sub-licensing | Whether modified code may be licensed under a different license (for example a copyright) or must retain the same license under which it was provided | Yes | Yes | Copylefted | Copylefted | Yes | 
+| Trademark Grant | Use of trademarks associated with the licensed code or its contributors by a licensee | ? | No | Yes | Yes | Not explicitly | 
+| License Compatibility | The extent to which the Scos license allows combining with software of other other communities.   | More is better.  Important to be compatible with GPL (at least GPL 3.0) | LGPLv3, GPLv3,  Affero GPLv3 | Affero GPLv3 | GPLv3, Affero GPLv3 | BSD-New, MPL 1.1, Apache 2.0,  LGPLv2,1, GPLv2, LGPLv3, GPLv3, Affero GPLv3 |
+| License Adoption | The adoption of the license in open source projects | High adoption, all things being equal | 22% | 16% | 6% | 26% | 
 ![Criteria Based License Evaluation](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/blob/master/Criteria%20based%20license%20eval.png)
 
 # Analysis
