@@ -65,7 +65,7 @@ Based on the fact that the TWG has a strong preference for Permissive licenses v
 
 # Recommendations
 
-Apache 2.0 and MIT are the most widely used open source licenses. Both are permissive which is a stated requirement from the TWG.  There are, however, terms and conditions issues as shown in the analysis around patent and trademark grant making it difficult to easily choose one license over the other.  There are also policy questions that need to be answered around these and other matters.  Two alternatives are presented below.
+Apache 2.0 and MIT are the most widely used open source licenses. Both are permissive which is a stated requirement from the TWG.  There are, however, terms and conditions issues around patent and trademark grant making it difficult to easily choose one license over the other.  There are also policy questions that need to be answered around these and other matters.  Two alternatives are presented below.
 
 ## Track 1 Recommendation
 The Apache 2.0 license is the strongest in terms of laying out grants and restrictions and thus far is an acceptable application software license to the TWG.  This track focuses on determining whether the Apache 2.0 license, Apache trademark policy, and Apache Contributor License Agreements (CLAs) are compatible with the policies of the projects sponsors, e.g., the City of Columbus and USDOT, and if so, implementing that license.  This track should continue in parallel with Track 2 if that path is chosen.
