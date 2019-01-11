@@ -65,13 +65,13 @@ Based on the fact that the TWG has a strong preference for Permissive licenses v
 
 # Recommendations
 
-Apache 2.0 and MIT are the most widely used open source licenses. Both are permissive which is a stated requirement from the TWG.  There are, however, terms and conditions issues as shown in the analysis around patent and trademark grant making it difficult to easily choose one license over the other.  There are also policy questions that need to be answered around these and other matters.
+Apache 2.0 and MIT are the most widely used open source licenses. Both are permissive which is a stated requirement from the TWG.  There are, however, terms and conditions issues as shown in the analysis around patent and trademark grant making it difficult to easily choose one license over the other.  There are also policy questions that need to be answered around these and other matters.  Two alternatives are presented below.
 
-## Primary Recommendation
-The Apache 2.0 license is the strongest in terms of laying out grants and restrictions and thus far is an acceptable application software license to the TWG.  Therefore, the primary recommended direction is to determine whether the Apache 2.0 license, Apache trademark policy, and Apache Contributor License Agreements (CLAs) are compatible with the policies of the projects sponsors, e.g., the City of Columbus and USDOT.  
+## Track 1 Recommendation
+The Apache 2.0 license is the strongest in terms of laying out grants and restrictions and thus far is an acceptable application software license to the TWG.  This track focuses on determining whether the Apache 2.0 license, Apache trademark policy, and Apache Contributor License Agreements (CLAs) are compatible with the policies of the projects sponsors, e.g., the City of Columbus and USDOT, and if so, implementing that license.
 
-## Backup Recommendation
-If necessary due to time factors or other considerations, the recommended backup plan would be to initially use the MIT license.  The MIT license is compatible with nearly all licenses and the SmartColumbusOS work could be relicensed under Apache 2.0 or another license when the terms and conditions are understood.  If that route is taken, it is also suggested to consider including the patent grant in the Individual and Corporate CLAs which would ensure that open source contributors provided a patent grant for their contribution.  Note that the Apache template for the CLAs could be used in conjunction with the MIT license. 
+## Track 2 Recommendation
+The plan for this track would be to initially use the MIT license.  The MIT license is compatible with nearly all licenses and the SmartColumbusOS work could be relicensed under Apache 2.0 or another license when the terms and conditions are understood.  If that route is taken, it is also suggested to consider including the patent grant in the Individual and Corporate CLAs which would ensure that open source contributors provided a patent grant for their contribution.  Note that the Apache template for the CLAs could be used in conjunction with the MIT license.  This track can go in parallel to the Track 1 activities, but not dependent on them except in the case of the CLA questions, 
 
 ## Clarifying Questions
 Below are specific questions that need to be answered to make these determinations and supporting the recommendations.  These questions are not exhaustive and will likely lead to additional questions:
