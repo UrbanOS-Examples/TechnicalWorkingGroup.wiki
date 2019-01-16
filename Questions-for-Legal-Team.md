@@ -5,7 +5,7 @@ TWG attendees: Tammy Chellis, Bill Shwanitz, Phil Norman, Brian King
 
 Q:  The SmartColumbusOS Technical Working Group has created [Criteria Based License Evaluation](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/wiki/Criteria-Based-License-Evaluation) including TWG preferences.  Does this evaluation cover terms and conditions related to the City and other government agencies?
 
-A: You have done a somewhat thorough task of comparing the licenses you are looking at.  From a legal perspective, the main things are the legal implications and business decisions.  The selection of what license to choose is mainly a business decision driven by your needs.  The criteria looks good and seems to be leading you down the path of Apache 2.0 but what do you do about trademarks.
+A: You have done a somewhat thorough task of comparing the licenses you are looking at.  From a legal perspective, the main things are the legal implications and business decisions.  The selection of what license to choose is mainly a business decision driven by your needs.  The criteria looks good and seems to be leading you down the path of Apache 2.0 but what do you do about trademarks needs to be worked out.
     
 Q: The [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0) is a good candidate based on our evaluation as it is a permissive license that includes Patent Grant.  Is this license a good match for Smart Columbus legally?
 
