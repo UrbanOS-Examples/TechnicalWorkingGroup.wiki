@@ -2,8 +2,8 @@ Table of Contents:
 
 * [Background](#background)
 * [Communities and Roles](#communities-and-roles)
-  * Communities
-  * Roles
+  * [Communities](#Communities)
+  * [Roles](#roles)
 * [Recommended Engagement Practices](#recommended-engagement-practices)
    * [Promote a lightweight decentralized governance that embodies Open Source Principles](#promote-a-lightweight-decentralized-governance-that-embodies-open-source-principles)
    * [Create an outreach program for targeted communities and roles within those communities](#create-an-outreach-program-for-targeted-communities-and-roles-within-those-communities)
