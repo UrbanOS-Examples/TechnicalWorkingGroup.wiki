@@ -13,7 +13,7 @@ Table of Contents:
 * [Engagement Practices with Community](#engagement-practices-with-community)
   * [Promote Open-Source Projects](#promote-open-source-projects)
   * [Define Topics for community events to engage outside contributors](#define-Topics-for-community-events-to-engage-outside-contributors)
-  * [Share progress of SC initatives and progress of projects]((#share-progress-of-sc-initatives-and-progress-of-projects)
+  * [Share progress of SC initatives and progress of projects](#share-progress-of-sc-initatives-and-progress-of-projects)
 * [Open-Source Projects](#open-source-projects)
 * [Community Events](#community-events)
 * [Hackathons](#hackathons)
