@@ -16,12 +16,13 @@ based on criteria defined in the [Open Source Licensing Criteria wiki page](http
 * Make Recommendations for the application open source license
 
 # Evaluation
+In this section we evaluate popular and potentially useful licenses based on criteria defined in the [Open Source Licensing Criteria wiki page](https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses) , including Apache v2, GPL v3, LGPL and MIT. 
 
 ![Criteria Based License Evaluation](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/blob/master/Criteria%20based%20license%20eval.png)
 
 # Analysis
 
-Based on the fact that the TWG has a strong preference for Permissive licenses versus Copyleft and weak Copyleft licenses, GPLv3 and LGPLv3 can be taken out of consideration for the license addressing _application software_, leaving the Apache 2.0 and the MIT licenses.  Below are pros and cons of these licenses remaining in contention.  
+Based on the fact that the TWG has a strong preference for Permissive licenses versus Copyleft and weak Copyleft licenses, GPLv3 and LGPLv3 can be taken out of consideration for the application, leaving the Apache 2.0 and the MIT licenses.  Set forth below are pros and cons of these licenses remaining in contention.  
 
 ## Apache 2.0
 ### Pros
@@ -47,7 +48,7 @@ Based on the fact that the TWG has a strong preference for Permissive licenses v
 ### Cons
  * Does not explicitly cover patent grant (question for legal whether implicit coverage is good enough)
  * Would not cover trademark restrictions if required
- * There are no rules on distribution.  For example, someone could distribute the entire unmodified SmartColumbusOS work under a different license.  The Apache license allows redistributing a derivative work under a different license, but not the original. 
+ * There are no rules on distribution.  For example, someone could distribute the entire unmodified Smart Columbus OS work under a different license.  The Apache license allows redistributing a derivative work under a different license, but not the original. 
 
 ## Alignment with TWG criteria preferences
 ### Patent Grant
@@ -71,10 +72,10 @@ Apache 2.0 and MIT are the most widely used open source licenses. Both are permi
 The Apache 2.0 license is the strongest in terms of laying out grants and restrictions and thus far is an acceptable application software license to the TWG.  This track focuses on determining whether the Apache 2.0 license, Apache trademark policy, and Apache Contributor License Agreements (CLAs) are compatible with the policies of the projects sponsors, e.g., the City of Columbus and USDOT, and if so, implementing that license.  This track should continue in parallel with Track 2 if that path is chosen.
 
 ## Track 2 Recommendation
-The plan for this track would be to initially use the MIT license.  The MIT license is compatible with nearly all licenses and the SmartColumbusOS work could be relicensed under Apache 2.0 or another license when the terms and conditions are understood.  If that route is taken, it is also suggested to consider including the patent grant in the Individual and Corporate CLAs which would ensure that open source contributors provided a patent grant for their contribution.  Note that the Apache template for the CLAs could be used in conjunction with the MIT license.  This track can go in parallel to the Track 1 activities, but not dependent on them except in the case of the CLA questions.
+The plan for this track would be to initially use the MIT license.  The MIT license is compatible with nearly all licenses and the SmartColumbusOS work could be relicensed under Apache 2.0 or another license when the terms and conditions are understood.  If that route is taken, it is also suggested to consider including the patent grant in the Individual and Corporate CLAs which would ensure that open source contributors provided a patent grant for their contribution.  Note that the Apache template for the CLAs could be used in conjunction with the MIT license.  This track can go in parallel to the Track 1 activities, but not dependent on them except in the case of the CLA questions.  A potential advantage of this track is that it may allow a more expedient route to license the OS code while analysis continues on the trademark issue.
 
 ## Clarifying Questions
-Below are specific questions that need to be answered to make these determinations and supporting the recommendations.  These questions are not exhaustive and will likely lead to additional questions:
+Below are specific questions that need to be answered to make determinations supporting the recommendations.  These questions are not exhaustive and will likely lead to additional questions:
 
 1. Is the [Apache Trademark policy](https://www.apache.org/foundation/marks/) compatible with the city of Columbus Smart Columbus Trademark business policy?  
 2. Is section 6 (Trademarks) of the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0) compatible with the city of Columbus Smart Columbus Trademark business policy?  
