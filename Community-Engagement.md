@@ -194,7 +194,7 @@ On a quartly basis, have an online web cast sharing progress and promoting how i
   * [OhioDevFest](https://ohiodevfest.com/)
   * [Lift Product Conference](https://liftproductcon.org/)
   * [Hack OHI/O](http://hack.osu.edu)
-* **Sponsoring**: Sponsoring community events by providing a space for community events, donating food and drinks, and providing utilities for speakers. 
+* **Sponsoring**: Sponsoring community events by providing a space for community events, donating food and drinks, and providing utilities for speakers. Taking initiaive with group leaders and working with the OS team to identify appropriate sponsorships.
   
 
 
@@ -226,7 +226,7 @@ A consistent and branded experience for social media is a necessity for growing 
 
 To create an on-going community, outside influence and support is a necessity for the success of SmartCity Columbus Operating System (OS). There are various ways to have community members get involved:
 
-* **Contribute to OS (Open Source Projects)**: (blurb here)
+* **Contribute to OS (Open Source Projects)**: Focus on initiaives of OS and all goals are being met of the group's Open Source Projects and outreach.
 * **Attend events**: View upcoming events [here](https://smart.columbus.gov/Get-Involved/Events/)
   * Each month The Smart Columbus Open Data Enthusiasts meets to share ideas with the community, sign up on [meetup.com](https://www.meetup.com/Smart-Columbus-Open-Data-Enthusiasts/).
   * Each quarter Smart Columbus shares outcomes and initiatives publicly, read our newsletters and provide us feedback.
