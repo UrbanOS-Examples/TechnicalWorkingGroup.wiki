@@ -1,36 +1,33 @@
-Table of contents:
 
-* [Background](#background)
-* [Model Organizations](#model-organizations)
-   * [Qualifications for a "model organization"](#qualifications-for-a-model-organization)
-* [Chosen model organizations / projects](#chosen-model-organizations--projects)
-   * [Elastic.co](#elasticco)
-      * [Pros](#pros)
-      * [Cons](#cons)
-      * [Misc final thoughts](#misc-final-thoughts)
-   * [Apache Software Foundation](#apache-software-foundation)
-      * [Pros](#pros-1)
-      * [Cons](#cons-1)
-      * [Misc final thoughts](#misc-final-thoughts-1)
-   * [Debian Social Contract](#debian-social-contract)
-      * [Pros](#pros-2)
-      * [Cons](#cons-2)
-      * [Misc final thoughts](#misc-final-thoughts-2)
-   * [opensource.org](#opensourceorg)
-      * [Pros](#pros-3)
-      * [Cons](#cons-3)
-      * [Misc final thoughts](#misc-final-thoughts-3)
-   * [OpenStreetMap Foundation](#openstreetmap-foundation)
-      * [Pros](#pros-4)
-      * [Cons](#cons-4)
-* [Recommendations](#recommendations)
-   * [From the pptx:](#from-the-pptx)
-   * [Who might we model after?](#who-might-we-model-after)
-      * [Pros](#pros-5)
-      * [Cons ( aka risks )](#cons--aka-risks-)
-* [Preserved from original for now - this needs merged](#preserved-from-original-for-now---this-needs-merged)
-
----
+- [Background](#background)
+- [Model Organizations](#model-organizations)
+	- [Qualifications for a "model organization"](#qualifications-for-a-model-organization)
+- [Chosen model organizations / projects](#chosen-model-organizations-projects)
+	- [Elastic.co](#elasticco)
+		- [Pros](#pros)
+		- [Cons](#cons)
+		- [Misc final thoughts](#misc-final-thoughts)
+	- [Apache Software Foundation](#apache-software-foundation)
+		- [Pros](#pros)
+		- [Cons](#cons)
+		- [Misc final thoughts](#misc-final-thoughts)
+	- [Debian Social Contract](#debian-social-contract)
+		- [Pros](#pros)
+		- [Cons](#cons)
+		- [Misc final thoughts](#misc-final-thoughts)
+	- [opensource.org](#opensourceorg)
+		- [Pros](#pros)
+		- [Cons](#cons)
+		- [Misc final thoughts](#misc-final-thoughts)
+	- [OpenStreetMap Foundation](#openstreetmap-foundation)
+		- [Pros](#pros)
+		- [Cons](#cons)
+- [Recommendations](#recommendations)
+	- [From the pptx:](#from-the-pptx)
+	- [Who might we model after?](#who-might-we-model-after)
+		- [Pros](#pros)
+		- [Cons ( aka risks )](#cons-aka-risks-)
+- [Post TWG segment 3 recommendations](#post-twg-segment-3-recommendations)
 
 ## Background
 
@@ -324,24 +321,14 @@ For the model we have discussed at various points for the NGO / long-term suppor
    * We want to get the start done right
    * We should consider existing TWG individuals
 
----
+## Post TWG segment 3 recommendations
 
-## Preserved from original for now - this needs merged
-
-Who engages the community well?  Who has the best quality and security?  And stuff like that.
-
-Reference issues [#2](https://github.com/SmartColumbusOS/TechnicalWorkingGroup/issues/2) and possibly others
-
-This post from WAY BACK in 2003 has some great stuff in it: [A Group Is Its Own Worst Enemy](http://www.shirky.com/writings/herecomeseverybody/group_enemy.html)
-
-It's long, but it gets down to:
-Three Things to Accept
-1. You cannot completely separate technical and social issues
-2. Members are different than users
-3. The core group has rights that trump individual rights in some situations
-
-And Four Things to Design For
-1. Handles the user can invest in (stable identity, reputation)
-2. A way for there to be members in good standing
-3. Some kind of segmentation of capabilities (some barriers to entry)
-4. Find a way to deal with scale
+1. Creation of an NGO or similar organization
+   * As part of this organization consideration into funding / sponsorship needs to be researched
+   * Further refine the roles as outlined in the Model Organizations wiki
+1. Consider bootstrapping of this org with existing members of The OS team as well as TWG members
+1. Select an existing software project to release as open source
+   * This will force the creation of steps to releasing a project
+   * Issue templates
+   * Contributions guide
+   * Etc
