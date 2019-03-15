@@ -1,4 +1,4 @@
-#### The table below is a summary of the March 5th Ideation discussion.  For details see the [March 5th Ideation Matrix](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Link-to-March-5-Ideation-Matrix)
+#### The table below is a summary of the March 5th Ideation discussion.  For details see the [March 5th Ideation Matrix](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Link-to-March-5-Ideation-Matrix) and [Issues 1-13 TWG Segment 4](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/issues)
 
 | Theme | Description | User Orgs | User Roles | Model Orgs 
 | --- | --- | --- | --- | --- |
