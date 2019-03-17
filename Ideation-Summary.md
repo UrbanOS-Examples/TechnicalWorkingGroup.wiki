@@ -1,4 +1,6 @@
-#### The table below is a summary of the March 5th Ideation discussion.  For details see the [March 5th Ideation Matrix](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Link-to-March-5-Ideation-Matrix) and [Issues 1-13 TWG Segment 4](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/issues)
+The table below is a summary of the March 5th Ideation discussion and subsequent collaboration.  For details see the [March 5th Ideation Matrix](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Link-to-March-5-Ideation-Matrix) and [Issues 1-13 TWG Segment 4](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/issues)
+
+The SCOS Category column refers to the [Smart City Operation System capabilities](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Focus-for-Track-4) that support an open data platform for the theme.  More than one category may apply to a theme and it is expected that (a) more categories may be defined and (b) categories may be added or removed from a theme as discussions unfold.
 
 | Theme | Description | User Orgs | User Roles | Model Orgs | SCOS Cat.
 | --- | --- | --- | --- | --- | --- |
